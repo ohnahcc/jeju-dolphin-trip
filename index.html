@@ -62,7 +62,8 @@ nav a:hover b{background:var(--strong)}
 nav a.on b{background:var(--ink);color:#fff}
 nav a.on{color:var(--ink);font-weight:600}
 
-section{padding:2.5rem 0 1rem;scroll-margin-top:5rem;border-bottom:1px solid var(--hair-soft)}
+section{padding:1.75rem 0 1rem;scroll-margin-top:5rem}
+section[hidden]{display:none}
 section:last-of-type{border-bottom:0}
 h2{font-size:22px;line-height:1.25;font-weight:600;margin:0;letter-spacing:-.02em}
 .lead{margin:.3rem 0 1.25rem;color:var(--muted);font-size:14px}
@@ -418,27 +419,57 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
 </main>
 
 <script>
-// 한국 시간 기준: 출발 전엔 D-day, 여행 중엔 '지금' 일정 표시
+// 한국 시간 기준: 출발 전엔 D-day, 여행 중엔 오늘 탭과 '지금' 일정 표시
 (function(){
   var KST='+09:00', now=Date.now();
   var go=Date.parse('2026-12-31T18:45:00'+KST), back=Date.parse('2027-01-03T07:30:00'+KST);
   var orb=document.getElementById('orb');
+  var nav=document.querySelector('nav');
+  var secs=[].slice.call(document.querySelectorAll('main section'));
+  var links={};
+  document.querySelectorAll('nav a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a;});
+
+  // 탭 하나만 보이기
+  function show(id, scroll){
+    if(!document.getElementById(id)) id='prep';
+    secs.forEach(function(sec){sec.hidden=sec.id!==id;});
+    Object.keys(links).forEach(function(k){
+      links[k].classList.toggle('on',k===id);
+      if(k===id) links[k].setAttribute('aria-current','page'); else links[k].removeAttribute('aria-current');
+    });
+    history.replaceState(null,'','#'+id);
+    if(scroll && nav.getBoundingClientRect().top<0) window.scrollTo(0, nav.offsetTop);
+  }
+  Object.keys(links).forEach(function(k){
+    links[k].addEventListener('click',function(e){e.preventDefault();show(k,true);});
+  });
+
+  // 갈림길에서 고르지 않은 쪽 일정은 '지금' 후보에서 뺀다
+  function onBranch(el){
+    var p=el.closest('.pane');
+    return !p || document.getElementById(p.classList.contains('pA')?'fA':'fB').checked;
+  }
+
+  var start=location.hash.slice(1);
   if(now<go){
     var d=Math.ceil((Date.parse('2026-12-31T00:00:00'+KST)-now)/864e5);
     orb.textContent=d>0?'D-'+d:'D-DAY';
   }else if(now<=back+3600e3){
     var cur=null;
     document.querySelectorAll('.slot[data-at]').forEach(function(el){
-      if(Date.parse(el.dataset.at+':00'+KST)<=now && el.offsetParent) cur=el;
+      if(Date.parse(el.dataset.at+':00'+KST)<=now && onBranch(el)) cur=el;
     });
     orb.textContent='지금';
     if(cur){
+      var day=cur.closest('section').id;
       cur.classList.add('now');
+      if(!start) start=day;
       orb.classList.add('go');
       orb.setAttribute('aria-label','지금 일정으로 이동');
-      orb.onclick=function(){cur.scrollIntoView({block:'center'});};
+      orb.onclick=function(){show(day);cur.scrollIntoView({block:'center'});};
     }
   }else{ orb.textContent='끝'; }
+  show(start||'prep', false);
 
   // 체크리스트를 이 기기에 저장
   var KEY='jeju-dolphin-check', saved={};
@@ -447,17 +478,6 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
     b.checked=!!saved[b.dataset.k];
     b.addEventListener('change',function(){saved[b.dataset.k]=b.checked;try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(e){}});
   });
-
-  // 보고 있는 날짜를 위 달력에 표시
-  var links={};
-  document.querySelectorAll('nav a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a;});
-  var io=new IntersectionObserver(function(es){
-    es.forEach(function(en){
-      if(!en.isIntersecting)return;
-      Object.keys(links).forEach(function(id){links[id].classList.toggle('on',id===en.target.id);});
-    });
-  },{rootMargin:'-40% 0px -55% 0px'});
-  document.querySelectorAll('main section').forEach(function(s){io.observe(s);});
 })();
 </script>
 </body>
