@@ -3,319 +3,355 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>제주 서쪽 바다, 돌고래 찾기 · 12/31–1/3</title>
-<meta name="description" content="배 안 타고 해안에서 남방큰돌고래 찾는 3박 4일 일정">
-<meta name="theme-color" content="#0b3442">
+<title>제주 서쪽, 돌고래 찾기 · 12/31–1/3</title>
+<meta name="description" content="배 안 타고 해안에서 남방큰돌고래 찾는 3박 4일">
+<meta name="theme-color" content="#ffffff">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
+/* Airbnb DESIGN.md 토큰: 흰 바탕 + 잉크 + 단일 강조색(Rausch), 부드러운 모서리, 그림자 1단계 */
 :root{
-  --ground:#eef2f1; --paper:#ffffff; --ink:#14191b; --muted:#465256; --line:#cfd8d6;
-  --sea:#0b3442; --sea-2:#124a5c; --link:#0b5a72; --tint:#e0ecee;
-  --sun:#9a4a0b; --sun-tint:#f6eadf; --warn-tint:#f3ece0;
-  --r:14px;
+  --canvas:#fff; --soft:#f7f7f7; --strong:#f2f2f2;
+  --ink:#222; --body:#3f3f3f; --muted:#6a6a6a;
+  --hair:#ddd; --hair-soft:#ebebeb;
+  --rausch:#ff385c; --rausch-ink:#e00b41; --rausch-tint:#fff0f3;
+  --r-sm:8px; --r-md:14px; --r-lg:20px; --full:9999px;
+  --shadow:rgba(0,0,0,.02) 0 0 0 1px, rgba(0,0,0,.04) 0 2px 6px, rgba(0,0,0,.1) 0 4px 8px;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--ground);color:var(--ink);
-  font:400 16px/1.6 "Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+body{margin:0;background:var(--canvas);color:var(--ink);
+  font:400 16px/1.5 "Pretendard Variable",Pretendard,-apple-system,system-ui,Roboto,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   word-break:keep-all;overflow-wrap:anywhere}
-::selection{background:#bfe0e6;color:var(--ink)}
-a{color:var(--link);text-underline-offset:3px}
-:focus-visible{outline:3px solid #2a8fab;outline-offset:2px;border-radius:6px}
+::selection{background:var(--rausch-tint)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:var(--r-sm)}
 .num,time{font-variant-numeric:tabular-nums}
-.wrap{max-width:40rem;margin:0 auto;padding:0 1.125rem}
+.wrap{max-width:40rem;margin:0 auto;padding:0 1.5rem}
+svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 
-/* 머리: 바다 색 면 + 수평선 */
-header{background:var(--sea);color:#fff;padding:2.25rem 0 0;position:relative}
-header::after{content:"";display:block;height:1px;background:rgba(255,255,255,.35)}
-h1{font-size:1.875rem;line-height:1.25;letter-spacing:-.025em;margin:0 0 .5rem;font-weight:750;text-wrap:balance}
-.sub{margin:0;color:#c9dde2;font-size:.95rem}
-#status{display:inline-block;margin-top:1rem;padding:.25rem .75rem;border-radius:999px;background:#fff;color:var(--sea);font-weight:700;font-size:.9rem}
-.facts{display:grid;grid-template-columns:1fr 1fr;margin:1.5rem 0 0;border-top:1px solid rgba(255,255,255,.2)}
-.facts div{padding:.85rem 0;border-bottom:1px solid rgba(255,255,255,.2)}
-.facts div:nth-child(odd){padding-right:.75rem;border-right:1px solid rgba(255,255,255,.2)}
-.facts div:nth-child(even){padding-left:.9rem}
-.facts dt{font-size:.8rem;color:#a9c7cf}
-.facts dd{margin:.1rem 0 0;font-weight:650;font-size:1.05rem}
-.facts dd small{display:block;font-weight:400;font-size:.8rem;color:#c9dde2}
+/* 머리 */
+header{padding:2rem 0 1.25rem}
+h1{font-size:28px;line-height:1.3;font-weight:700;margin:0;letter-spacing:-.01em}
+.sub{margin:.25rem 0 0;color:var(--muted);font-size:14px}
+/* 검색창 모양의 여행 요약 알약 + 원형 버튼 */
+.trip{display:flex;align-items:center;margin-top:1.25rem;border-radius:var(--full);box-shadow:var(--shadow);padding:.5rem .5rem .5rem 0;background:var(--canvas)}
+.trip div{flex:1;padding:0 1.1rem;min-width:0}
+.trip div+div{border-left:1px solid var(--hair)}
+.trip small{display:block;font-size:12px;font-weight:600;color:var(--ink)}
+.trip span{display:block;font-size:14px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.orb{flex:none;width:52px;height:52px;border-radius:var(--full);background:var(--rausch-ink);color:#fff;border:0;font:inherit;font-size:13px;font-weight:700;display:grid;place-content:center;line-height:1.1;text-align:center;cursor:default}
+.orb.go{cursor:pointer}
+.orb.go:active{background:#c10937}
+.flights{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:1rem}
+.fl{border:1px solid var(--hair);border-radius:var(--r-md);padding:.85rem 1rem}
+.fl small{display:flex;align-items:center;gap:.35rem;font-size:13px;color:var(--muted)}
+.fl small svg.i{width:16px;height:16px}
+.fl b{display:block;font-size:20px;font-weight:600;margin-top:.15rem}
+.fl span{font-size:13px;color:var(--muted)}
 
-/* 날짜 이동 */
-nav{position:sticky;top:0;z-index:5;background:var(--ground);border-bottom:1px solid var(--line)}
-nav ul{display:flex;gap:.375rem;list-style:none;margin:0 auto;padding:.6rem 1.125rem;max-width:40rem;overflow-x:auto;scrollbar-width:none}
-nav ul::-webkit-scrollbar{display:none}
-nav a{display:block;white-space:nowrap;padding:.4rem .8rem;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:600}
-nav a:hover{border-color:var(--link)}
-nav a.on{background:var(--sea);border-color:var(--sea);color:#fff}
+/* 날짜 선택(달력 원형 칸) */
+nav{position:sticky;top:0;z-index:5;background:var(--canvas);border-bottom:1px solid var(--hair-soft)}
+nav ul{display:flex;justify-content:space-between;list-style:none;margin:0 auto;padding:.6rem 1rem;max-width:40rem}
+nav a{display:flex;flex-direction:column;align-items:center;gap:.15rem;text-decoration:none;color:var(--muted);font-size:12px;font-weight:500;min-width:44px}
+nav a b{display:grid;place-content:center;width:40px;height:40px;border-radius:var(--full);font-size:15px;font-weight:600;color:var(--ink)}
+nav a b svg.i{width:18px;height:18px}
+nav a:hover b{background:var(--strong)}
+nav a.on b{background:var(--ink);color:#fff}
+nav a.on{color:var(--ink);font-weight:600}
 
-section{padding:2.5rem 0 .5rem;scroll-margin-top:3.5rem}
-h2{font-size:1.4rem;letter-spacing:-.02em;margin:0 0 .25rem;line-height:1.3}
-.lead{margin:0 0 1.25rem;color:var(--muted)}
-h3{font-size:1.05rem;margin:0;line-height:1.4}
-p{margin:.35rem 0}
+section{padding:2.5rem 0 1rem;scroll-margin-top:5rem;border-bottom:1px solid var(--hair-soft)}
+section:last-of-type{border-bottom:0}
+h2{font-size:22px;line-height:1.25;font-weight:600;margin:0;letter-spacing:-.02em}
+.lead{margin:.3rem 0 1.25rem;color:var(--muted);font-size:14px}
+h3{font-size:16px;font-weight:600;margin:0;line-height:1.35}
 
-/* 시간표 */
-ol.tl{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.slot{display:grid;grid-template-columns:3.6rem 1fr;gap:.75rem;padding:1rem .5rem 1rem 0;border-bottom:1px solid var(--line);border-radius:0}
-.slot>time{font-weight:700;font-size:1rem;padding-top:.05rem}
-.slot.sun>time{color:var(--sun)}
-.slot.now{background:var(--tint);border-radius:var(--r);border-bottom-color:transparent;padding-left:.5rem;margin-left:-.5rem}
-.slot.now>time::after{content:"지금";display:block;margin-top:.2rem;font-size:.72rem;color:#fff;background:var(--sea);border-radius:999px;text-align:center;width:2.6rem;padding:.05rem 0}
-.meta{color:var(--muted);font-size:.92rem}
-.acts{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.55rem}
-.pill{display:inline-flex;align-items:center;gap:.3rem;min-height:2.25rem;padding:.3rem .8rem;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--link);font-size:.88rem;font-weight:600;text-decoration:none}
-.pill{white-space:nowrap;flex:none}
-.pill:hover{border-color:var(--link)}
-.pill svg{width:14px;height:14px;flex:none}
-ul.stops{list-style:none;margin:.6rem 0 0;padding:0}
-ul.stops li{display:flex;justify-content:space-between;align-items:center;gap:.75rem;padding:.55rem 0;border-top:1px dashed var(--line)}
-ul.stops li span small{display:block;color:var(--muted);font-size:.82rem}
-.note{margin-top:.6rem;padding:.7rem .85rem;border-radius:12px;background:var(--warn-tint);font-size:.92rem}
-.note.sea{background:var(--tint)}
-.note b{font-weight:700}
+/* 시간표: 한 줄 제목 + 한 줄 메타 */
+ol.tl{list-style:none;margin:0;padding:0}
+.slot{display:grid;grid-template-columns:3.25rem minmax(0,1fr);gap:.25rem .75rem;padding:.85rem 0}
+.slot>time{font-size:14px;font-weight:600;padding-top:.1rem}
+.slot.sun>time{color:var(--rausch-ink)}
+.meta{color:var(--muted);font-size:14px;margin:.1rem 0 0}
+.slot.now{position:relative}
+.slot.now::before{content:"";position:absolute;inset:0 -.75rem;border-radius:var(--r-md);background:var(--rausch-tint);z-index:-1}
+.slot.now>time::after{content:"지금";display:block;margin-top:.25rem;width:2.4rem;text-align:center;font-size:11px;font-weight:600;color:#fff;background:var(--rausch-ink);border-radius:var(--full)}
+.acts{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem}
+.btn{display:inline-flex;align-items:center;gap:.3rem;height:34px;padding:0 .85rem;border-radius:var(--full);border:1px solid var(--hair);font-size:13px;font-weight:500;text-decoration:none;color:var(--ink);white-space:nowrap}
+.btn:hover{border-color:var(--ink)}
+.btn svg.i{width:15px;height:15px}
+details.more{margin-top:.35rem}
+details.more summary{cursor:pointer;font-size:13px;font-weight:600;text-decoration:underline;text-underline-offset:3px;list-style:none;display:inline-block}
+details.more summary::-webkit-details-marker{display:none}
+details.more[open] summary{margin-bottom:.35rem}
+details.more p{margin:.25rem 0;font-size:14px;color:var(--body)}
 
-/* 갈림길 */
-.branch{margin-top:1rem;border:1px solid var(--line);border-radius:var(--r);background:var(--paper);padding:1rem 1rem .25rem}
-.branch h3{font-size:1rem}
-.branch .tag{display:inline-block;font-size:.78rem;font-weight:700;color:var(--sea);background:var(--tint);border-radius:999px;padding:.1rem .55rem;margin-bottom:.35rem}
-.branch ol.tl{border-top:0}
-.branch .slot:last-child{border-bottom:0}
+/* 장소 카드: 가로로 넘기기 */
+.rail{display:flex;gap:.75rem;overflow-x:auto;scroll-snap-type:x mandatory;margin:.75rem -1.5rem 0 calc(-3.25rem - .75rem);padding:.25rem 1.5rem .75rem calc(3.25rem + .75rem);scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.card{flex:0 0 11.5rem;scroll-snap-align:start;border:1px solid var(--hair);border-radius:var(--r-md);padding:.9rem;display:flex;flex-direction:column;gap:.15rem;text-decoration:none;color:var(--ink);background:var(--canvas)}
+.card:hover{box-shadow:var(--shadow);border-color:transparent}
+.card .no{font-size:12px;font-weight:600;color:var(--muted)}
+.card b{font-size:15px;font-weight:600}
+.card span{font-size:13px;color:var(--muted)}
+.card em{margin-top:auto;padding-top:.5rem;font-style:normal;font-size:13px;font-weight:600;display:flex;align-items:center;gap:.25rem}
+.card em svg.i{width:14px;height:14px}
 
-/* 준비물 체크 */
-ul.check{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-ul.check label{display:flex;gap:.75rem;align-items:flex-start;padding:.85rem 0;border-bottom:1px solid var(--line);cursor:pointer}
-ul.check input{appearance:none;flex:none;width:1.35rem;height:1.35rem;margin:.15rem 0 0;border:2px solid #7d8c90;border-radius:6px;background:var(--paper);display:grid;place-content:center}
-ul.check input:checked{background:var(--sea);border-color:var(--sea)}
-ul.check input:checked::after{content:"";width:.45rem;height:.75rem;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:translateY(-1px) rotate(45deg)}
-ul.check input:checked+span{color:var(--muted);text-decoration:line-through;text-decoration-color:#9aa7ab}
-ul.check small{display:block;color:var(--muted);font-size:.85rem}
+/* 갈림길 탭 */
+.fork{margin-top:1rem}
+.fork input{position:absolute;opacity:0;pointer-events:none}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--strong);border-radius:var(--full);padding:4px}
+.seg label{text-align:center;padding:.55rem .5rem;border-radius:var(--full);font-size:14px;font-weight:500;color:var(--muted);cursor:pointer}
+#fA:checked~.seg label[for=fA],#fB:checked~.seg label[for=fB]{background:var(--canvas);color:var(--ink);font-weight:600;box-shadow:var(--shadow)}
+#fA:focus-visible~.seg label[for=fA],#fB:focus-visible~.seg label[for=fB]{outline:2px solid var(--ink)}
+.fork .pane{display:none;padding-top:.5rem}
+#fA:checked~.pA,#fB:checked~.pB{display:block}
 
-ul.plain{margin:.25rem 0 0;padding-left:1.1rem}
-ul.plain li{margin:.4rem 0}
-table{width:100%;border-collapse:collapse;font-size:.92rem;margin:.5rem 0;background:var(--paper);border-radius:12px;overflow:hidden}
-th,td{padding:.55rem .65rem;text-align:left;border-bottom:1px solid var(--line)}
-th{font-weight:650;background:#f6f8f8}
-tr:last-child td{border-bottom:0}
-details{border-top:1px solid var(--line);padding:.75rem 0}
-summary{cursor:pointer;font-weight:650}
-details ul{font-size:.88rem;padding-left:1.1rem}
-details li{margin:.35rem 0}
-footer{padding:2rem 0 5rem;color:var(--muted);font-size:.85rem}
+/* 체크리스트 */
+ul.check{list-style:none;margin:0;padding:0}
+ul.check label{display:flex;gap:.85rem;align-items:flex-start;padding:.75rem 0;cursor:pointer}
+ul.check input{appearance:none;flex:none;width:22px;height:22px;margin:.05rem 0 0;border:1.5px solid #b0b0b0;border-radius:6px;display:grid;place-content:center;background:var(--canvas)}
+ul.check input:checked{background:var(--rausch);border-color:var(--rausch)}
+ul.check input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2.2px 2.2px 0;transform:translateY(-1px) rotate(45deg)}
+ul.check input:checked+span b{text-decoration:line-through;color:var(--muted)}
+ul.check b{font-weight:500}
+ul.check small{display:block;color:var(--muted);font-size:13px}
 
-#jump{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom));z-index:6;border:0;border-radius:999px;background:var(--sea);color:#fff;font:inherit;font-weight:700;font-size:.92rem;padding:.75rem 1.1rem;box-shadow:0 6px 18px rgba(11,52,66,.28);cursor:pointer}
-#jump[hidden]{display:none}
+/* 팁: 아이콘 + 한 줄 */
+ul.rows{list-style:none;margin:0;padding:0}
+ul.rows li{display:flex;gap:1rem;align-items:flex-start;padding:.7rem 0}
+ul.rows li svg.i{width:24px;height:24px;margin-top:.05rem}
+h3.mt{margin-top:1.75rem;margin-bottom:.25rem}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:.5rem 0}
+th,td{padding:.5rem .25rem;text-align:left;border-bottom:1px solid var(--hair-soft)}
+th{font-weight:600;color:var(--muted);font-size:13px}
+details.src{border-top:1px solid var(--hair-soft);padding:.85rem 0}
+details.src summary{cursor:pointer;font-weight:600;font-size:15px}
+details.src ul{font-size:13px;padding-left:1.1rem;color:var(--body)}
+details.src li{margin:.35rem 0}
+footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
 </style>
 </head>
 <body>
+<!-- 아이콘 묶음: 같은 선 굵기로 직접 그린 SVG -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M10.5 3.5 12 10l7 3.5v2l-7-1.5-.5 4 2 1.5v1.5l-3.5-1-3.5 1V20l2-1.5-.5-4-7 1.5v-2L10 10l.5-6.5a1 1 0 0 1 2 0"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h3.5l1.5 4-2 1.5a11 11 0 0 0 6.5 6.5l1.5-2 4 1.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-fin" viewBox="0 0 24 24"><path d="M3 17c3 0 4-1.5 6-1.5s3 1.5 6 1.5 4-1.5 6-1.5"/><path d="M8 15.5C9 10 12 6 17 5c-1.5 3-2 6.5-1 10.5"/></symbol>
+  <symbol id="i-boat" viewBox="0 0 24 24"><path d="M3 14h18l-2.5 5h-13Z"/><path d="M12 14V4l6 7h-6"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><path d="m15 9 6-3"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 9h11a3 3 0 1 0-3-3"/><path d="M3 15h15a3 3 0 1 1-3 3"/><path d="M3 12h7"/></symbol>
+  <symbol id="i-rock" viewBox="0 0 24 24"><path d="M3 19h18l-4-8-3 3-3-6-4 6Z"/><path d="M4 5l16 14" /></symbol>
+  <symbol id="i-drone" viewBox="0 0 24 24"><rect x="9" y="10" width="6" height="4" rx="1"/><path d="M9 11 5.5 7.5M15 11l3.5-3.5M9 13l-3.5 3.5M15 13l3.5 3.5"/><path d="M3 7.5h5M16 7.5h5M3 16.5h5M16 16.5h5"/><path d="M4 4l16 16"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 13V6.5a1.5 1.5 0 0 1 3 0V12m0-6.5v-1a1.5 1.5 0 0 1 3 0V12m0-6a1.5 1.5 0 0 1 3 0v7c0 4-2.5 7-6.5 7S5 17.5 4.5 15l-.5-2a1.5 1.5 0 0 1 2.8-1l1.2 2"/><path d="M4 4l16 16"/></symbol>
+  <symbol id="i-won" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m7.5 8 2 8 2.5-6 2.5 6 2-8M7 11h10"/></symbol>
+  <symbol id="i-tip" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3Z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
 
-<header>
-  <div class="wrap">
-    <h1>제주 서쪽 바다,<br>돌고래 찾기</h1>
-    <p class="sub">2026. 12. 31.(목) – 2027. 1. 3.(일) · 3박 4일<br>배는 안 타고, 해안에서만 찾아요</p>
-    <span id="status" class="num">일정표</span>
-    <dl class="facts">
-      <div><dt>가는 편</dt><dd class="num">18:45 김포 출발<small>제주 19:55 도착 예상</small></dd></div>
-      <div><dt>오는 편</dt><dd class="num">07:30 제주 출발<small>1/3 06:30까지 공항</small></dd></div>
-      <div><dt>1/1 해돋이 · 사계</dt><dd class="num">07:38<small>07:10부터 밝아짐</small></dd></div>
-      <div><dt>1/1 해넘이 · 신도리</dt><dd class="num">17:38<small>해안 찾기는 여기까지</small></dd></div>
-    </dl>
+<header class="wrap">
+  <h1>제주 서쪽,<br>돌고래 찾으러 감</h1>
+  <p class="sub">3박 4일 · 배 없이 해안에서만</p>
+  <div class="trip">
+    <div><small>어디</small><span>대정·한경 해안</span></div>
+    <div><small>언제</small><span class="num">12/31 – 1/3</span></div>
+    <button class="orb num" id="orb" type="button" aria-label="여행 상태">D-?</button>
+  </div>
+  <div class="flights">
+    <div class="fl"><small><svg class="i"><use href="#i-plane"/></svg>가는 편 · 12/31</small><b class="num">18:45</b><span>김포 → 제주 19:55</span></div>
+    <div class="fl"><small><svg class="i" style="transform:scaleX(-1)"><use href="#i-plane"/></svg>오는 편 · 1/3</small><b class="num">07:30</b><span>06:30까지 공항</span></div>
   </div>
 </header>
 
-<nav aria-label="날짜별 이동">
+<nav aria-label="날짜">
   <ul>
-    <li><a href="#prep">준비</a></li>
-    <li><a href="#d0">12/31</a></li>
-    <li><a href="#d1">1/1</a></li>
-    <li><a href="#d2">1/2</a></li>
-    <li><a href="#d3">1/3</a></li>
-    <li><a href="#how">찾는 법</a></li>
-    <li><a href="#src">출처</a></li>
+    <li><a href="#prep"><b><svg class="i"><use href="#i-check"/></svg></b>준비</a></li>
+    <li><a href="#d0"><b class="num">31</b>목</a></li>
+    <li><a href="#d1"><b>1</b>금</a></li>
+    <li><a href="#d2"><b>2</b>토</a></li>
+    <li><a href="#d3"><b>3</b>일</a></li>
+    <li><a href="#how"><b><svg class="i"><use href="#i-tip"/></svg></b>팁</a></li>
   </ul>
 </nav>
 
 <main class="wrap">
 
 <section id="prep">
-  <h2>출발 전에 할 일</h2>
-  <p class="lead">누르면 체크돼요. 이 폰에만 저장됩니다.</p>
+  <h2>출발 전 체크</h2>
+  <p class="lead">누르면 체크, 이 폰에만 저장돼요</p>
   <ul class="check">
-    <li><label><input type="checkbox" data-k="car"><span>렌터카 예약<small>12/31 밤 20시 넘어서 차를 받을 수 있고, 1/3 아침 6시에 반납되는 업체로. 셔틀은 20시 전후에 끝나는 곳이 많고, 밤에 받으면 1~3만 원을 더 받는 곳이 많아요(블로그 기준).</small></span></label></li>
-    <li><label><input type="checkbox" data-k="stay"><span>숙소 예약<small>12/31·1/1은 대정·사계 쪽 2박, 1/2 밤은 공항 근처나 함덕 1박</small></span></label></li>
-    <li><label><input type="checkbox" data-k="call"><span>1/1 식당 영업 전화로 확인<small>한라전복, 섬밥, 미영이네, 부두식당. 새해 첫날 영업은 블로그에도 공식 자료에도 없었어요.</small></span></label></li>
-    <li><label><input type="checkbox" data-k="book"><span>미영이네 캐치테이블 예약</span></label></li>
-    <li><label><input type="checkbox" data-k="gear"><span>쌍안경, 바람막이, 장갑, 핫팩<small>고산 1월 평균기온 6.1℃, 낮 최고 8.4℃. 바람 때문에 훨씬 춥게 느껴져요.</small></span></label></li>
-    <li><label><input type="checkbox" data-k="wind"><span>전날 밤마다 바람 예보 확인<small>1/1과 1/2 중 바람이 약한 날에 해안 찾기를 몰아서 해요. 해돋이는 1/1 고정.</small></span></label></li>
+    <li><label><input type="checkbox" data-k="car"><span><b>렌터카 예약</b><small>밤 인수 + 1/3 새벽 6시 반납 되는 곳</small></span></label></li>
+    <li><label><input type="checkbox" data-k="stay"><span><b>숙소 예약</b><small>대정·사계 2박 + 공항/함덕 1박</small></span></label></li>
+    <li><label><input type="checkbox" data-k="call"><span><b>1/1 식당 영업 전화</b><small>한라전복 · 섬밥 · 미영이네 · 부두식당</small></span></label></li>
+    <li><label><input type="checkbox" data-k="book"><span><b>미영이네 캐치테이블</b></span></label></li>
+    <li><label><input type="checkbox" data-k="gear"><span><b>쌍안경 · 바람막이 · 장갑 · 핫팩</b></span></label></li>
+    <li><label><input type="checkbox" data-k="wind"><span><b>전날 밤 바람 예보</b><small>덜 부는 날에 해안 찾기 몰기</small></span></label></li>
   </ul>
+  <details class="more"><summary>렌터카 더보기</summary>
+    <p>셔틀은 20시 전후에 끝나는 곳이 많고, 밤에 받으면 1~3만 원 더 받는 곳이 많아요(블로그 기준). 많은 업체가 08시부터 반납을 받아서 새벽 반납 되는지 꼭 물어봐요.</p>
+  </details>
 </section>
 
 <section id="d0">
   <h2>12/31 목 · 도착</h2>
-  <p class="lead">저녁은 김포공항에서 먹고 타요.</p>
+  <p class="lead">저녁은 김포에서 먹고 타요</p>
   <ol class="tl">
     <li class="slot" data-at="2026-12-31T18:45"><time>18:45</time><div><h3>김포 출발</h3></div></li>
-    <li class="slot" data-at="2026-12-31T19:55"><time>19:55</time><div><h3>제주 도착</h3><p class="meta">1층으로 나와서 렌터카 받기</p></div></li>
-    <li class="slot" data-at="2026-12-31T20:30"><time>20:30</time><div><h3>대정·사계 숙소로</h3><p class="meta">차로 1시간쯤</p></div></li>
-    <li class="slot" data-at="2026-12-31T21:30"><time>21:30</time><div><h3>숙소 도착</h3><p class="meta">내일 06:00 기상</p>
-      <p class="note"><b>차를 못 받으면</b> 공항에서 버스: 151번 21:45 출발(운진항 23:00 도착), 151-1번 22:30 출발(운진항 23:40 도착)이 사실상 막차예요. 블로그에 나온 26번 심야버스는 제주 버스정보시스템에 없어요.</p>
+    <li class="slot" data-at="2026-12-31T19:55"><time>19:55</time><div><h3>제주 도착 → 렌터카</h3><p class="meta">1층으로 나가기</p></div></li>
+    <li class="slot" data-at="2026-12-31T21:30"><time>21:30</time><div><h3>대정·사계 숙소</h3><p class="meta">차로 1시간</p>
+      <details class="more"><summary>차 못 받으면?</summary>
+        <p>공항 버스 151번 21:45(운진항 23:00), 151-1번 22:30(운진항 23:40)이 사실상 막차. 블로그에 나온 26번은 버스정보시스템에 없어요.</p>
+      </details>
     </div></li>
   </ol>
 </section>
 
 <section id="d1">
-  <h2>1/1 금 · 해돋이와 노을해안로</h2>
-  <p class="lead">오늘이 메인이에요. 찐텐으로 가요. 대정 숙소 기준이고, 바람이 세면 오후 해안 찾기를 1/2 일정과 바꿔요.</p>
+  <h2>1/1 금 · 해돋이 + 돌고래</h2>
+  <p class="lead">오늘이 메인, 찐텐으로 가요</p>
   <ol class="tl">
-    <li class="slot sun" data-at="2027-01-01T06:50"><time>06:50</time><div><h3>형제섬 앞 해안에서 해돋이</h3>
-      <p class="meta">06:35 출발. 07:10부터 밝아지고 07:38에 해가 떠요.</p>
-      <p class="note">평일 1월에도 07:20에 주차장이 다 찼다는 후기가 있어요. 해 뜨는 시각은 수평선 기준이라 지형에 가려 조금 늦게 보일 수 있어요.</p>
-      <div class="acts"><a class="pill" href="https://map.naver.com/p/search/형제해안로 192">지도</a></div>
+    <li class="slot sun" data-at="2027-01-01T06:50"><time>06:50</time><div><h3>형제섬 해돋이 07:38</h3><p class="meta">06:35 출발 · 주차 일찍 참</p>
+      <div class="acts"><a class="btn" href="https://map.naver.com/p/search/형제해안로 192"><svg class="i"><use href="#i-pin"/></svg>지도</a></div>
+      <details class="more"><summary>더보기</summary>
+        <p>07:10부터 밝아져요. 해 뜨는 시각은 수평선 기준이라 지형에 가려 조금 늦게 보일 수 있어요. 1월 평일에도 07:20에 만차였다는 후기가 있어요.</p>
+      </details>
     </div></li>
-    <li class="slot" data-at="2027-01-01T08:30"><time>08:30</time><div><h3>아침 · 한라전복</h3>
-      <p class="meta">전복돌솥밥 12,000원 · 08:30–17:00 · 목 휴무</p>
-      <div class="acts"><a class="pill" href="https://map.naver.com/p/search/한라전복 대정">지도</a><a class="pill" href="tel:0647921313">전화 064-792-1313</a></div>
+    <li class="slot" data-at="2027-01-01T08:30"><time>08:30</time><div><h3>한라전복</h3><p class="meta">전복돌솥밥 12,000원 · 목 휴무</p>
+      <div class="acts"><a class="btn" href="https://map.naver.com/p/search/한라전복 대정"><svg class="i"><use href="#i-pin"/></svg>지도</a><a class="btn" href="tel:0647921313"><svg class="i"><use href="#i-phone"/></svg>전화</a></div>
     </div></li>
-    <li class="slot" data-at="2027-01-01T10:00"><time>10:00</time><div><h3>수애기베이커리</h3>
-      <p class="meta">10:00–20:00 · 목 휴무</p>
-      <div class="acts"><a class="pill" href="https://map.naver.com/p/search/수애기베이커리">지도</a></div>
+    <li class="slot" data-at="2027-01-01T10:00"><time>10:00</time><div><h3>수애기베이커리</h3><p class="meta">10–20시 · 목 휴무</p>
+      <div class="acts"><a class="btn" href="https://map.naver.com/p/search/수애기베이커리"><svg class="i"><use href="#i-pin"/></svg>지도</a></div>
     </div></li>
-    <li class="slot" data-at="2027-01-01T10:30"><time>10:30</time><div><h3>송악산 둘레길 걷기</h3>
-      <p class="meta">2.8km, 1시간쯤. 걸으면서 바다 쪽을 계속 봐요.</p>
-      <div class="acts"><a class="pill" href="https://map.naver.com/p/search/송악산 둘레길">지도</a></div>
+    <li class="slot" data-at="2027-01-01T10:30"><time>10:30</time><div><h3>송악산 둘레길</h3><p class="meta">2.8km · 1시간 · 바다 보면서 걷기</p>
+      <div class="acts"><a class="btn" href="https://map.naver.com/p/search/송악산 둘레길"><svg class="i"><use href="#i-pin"/></svg>지도</a></div>
     </div></li>
-    <li class="slot" data-at="2027-01-01T12:00"><time>12:00</time><div><h3>점심 · 섬밥 또는 하르방밀면</h3>
-      <p class="meta">섬밥 10:30–14:30, 월 휴무, 15,000원</p>
-      <div class="acts"><a class="pill" href="https://map.naver.com/p/search/섬밥 대정">섬밥</a><a class="pill" href="https://map.naver.com/p/search/동일하모로 229">하르방밀면</a></div>
+    <li class="slot" data-at="2027-01-01T12:00"><time>12:00</time><div><h3>섬밥 or 하르방밀면</h3><p class="meta">섬밥 10:30–14:30 · 월 휴무</p>
+      <div class="acts"><a class="btn" href="https://map.naver.com/p/search/섬밥 대정"><svg class="i"><use href="#i-pin"/></svg>섬밥</a><a class="btn" href="https://map.naver.com/p/search/동일하모로 229"><svg class="i"><use href="#i-pin"/></svg>하르방밀면</a></div>
     </div></li>
-    <li class="slot" data-at="2027-01-01T13:00"><time>13:00</time><div><h3>노을해안로에서 돌고래 찾기</h3>
-      <p class="meta">신도포구에서 시작해 남쪽으로 내려와요. 블로그 목격담은 대부분 낮 12~17시였어요. 차로 계속 옮겨 다니기보다 한 곳에서 1~2시간 기다리는 쪽을 권하는 후기가 많아요.</p>
-      <ul class="stops">
-        <li><span>신도포구<small>주차장, 화장실 있음</small></span><a class="pill" href="https://map.naver.com/p/search/신도포구">지도</a></li>
-        <li><span>오롯이온당 (카페)<small>노을해안로 434</small></span><a class="pill" href="https://map.naver.com/p/search/노을해안로 434">지도</a></li>
-        <li><span>영락리방파제</span><a class="pill" href="https://map.naver.com/p/search/영락리방파제">지도</a></li>
-        <li><span>CU 서귀영락해안도로점 2층<small>노을해안로 288</small></span><a class="pill" href="https://map.naver.com/p/search/노을해안로 288">지도</a></li>
-        <li><span>바당미술관<small>노을해안로 96</small></span><a class="pill" href="https://map.naver.com/p/search/노을해안로 96">지도</a></li>
-        <li><span>일과리 해안 그네</span><a class="pill" href="https://map.naver.com/p/search/일과리 그네">지도</a></li>
-      </ul>
+    <li class="slot" data-at="2027-01-01T13:00"><time>13:00</time><div><h3>노을해안로 돌고래 찾기</h3><p class="meta">북 → 남 · 한 곳에서 1~2시간 버티기</p>
+      <div class="rail">
+        <a class="card" href="https://map.naver.com/p/search/신도포구"><span class="no">1</span><b>신도포구</b><span>주차 · 화장실</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+        <a class="card" href="https://map.naver.com/p/search/노을해안로 434"><span class="no">2</span><b>오롯이온당</b><span>카페</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+        <a class="card" href="https://map.naver.com/p/search/영락리방파제"><span class="no">3</span><b>영락리방파제</b><span>방파제</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+        <a class="card" href="https://map.naver.com/p/search/노을해안로 288"><span class="no">4</span><b>CU 영락해안도로점</b><span>2층에서 보기</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+        <a class="card" href="https://map.naver.com/p/search/노을해안로 96"><span class="no">5</span><b>바당미술관</b><span>노을해안로 96</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+        <a class="card" href="https://map.naver.com/p/search/일과리 그네"><span class="no">6</span><b>일과리 그네</b><span>해안 그네</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+      </div>
     </div></li>
-    <li class="slot sun" data-at="2027-01-01T17:38"><time>17:38</time><div><h3>해넘이</h3><p class="meta">해 지면 해안 찾기는 끝</p></div></li>
-    <li class="slot" data-at="2027-01-01T18:30"><time>18:30</time><div><h3>저녁 · 모슬포 미영이네 또는 부두식당</h3>
-      <p class="meta">미영이네: 수 휴무, 주문 마감 20:30, 캐치테이블 예약 · 부두식당: 하모항구로 62</p>
-      <div class="acts"><a class="pill" href="https://map.naver.com/p/search/하모항구로 42">미영이네</a><a class="pill" href="https://map.naver.com/p/search/하모항구로 62">부두식당</a></div>
+    <li class="slot sun" data-at="2027-01-01T17:38"><time>17:38</time><div><h3>해넘이</h3><p class="meta">해 지면 찾기 끝</p></div></li>
+    <li class="slot" data-at="2027-01-01T18:30"><time>18:30</time><div><h3>미영이네 or 부두식당</h3><p class="meta">모슬포 · 미영이네 수 휴무, 20:30 주문 마감</p>
+      <div class="acts"><a class="btn" href="https://map.naver.com/p/search/하모항구로 42"><svg class="i"><use href="#i-pin"/></svg>미영이네</a><a class="btn" href="https://map.naver.com/p/search/하모항구로 62"><svg class="i"><use href="#i-pin"/></svg>부두식당</a></div>
     </div></li>
-    <li class="slot" data-at="2027-01-01T20:00"><time>20:00</time><div><h3>선택 · 루나폴 '해리 포터: 금지된 숲'</h3>
-      <p class="meta">안덕면 일주서로 1836 · 17:00–24:00, 마지막 입장 23:00 · 성인 39,000원 · 둘러보는 데 60~90분</p>
-      <div class="acts"><a class="pill" href="https://map.naver.com/p/search/일주서로 1836">지도</a></div>
+    <li class="slot" data-at="2027-01-01T20:00"><time>20:00</time><div><h3>(선택) 루나폴 해리 포터</h3><p class="meta">39,000원 · 막입장 23:00 · 60~90분</p>
+      <div class="acts"><a class="btn" href="https://map.naver.com/p/search/일주서로 1836"><svg class="i"><use href="#i-pin"/></svg>지도</a></div>
     </div></li>
   </ol>
 </section>
 
 <section id="d2">
-  <h2>1/2 토 · 수월봉, 그다음은 결과 따라</h2>
-  <p class="lead">오늘 밤은 공항 쪽에서 자요. 내일 비행기가 07:30이에요.</p>
+  <h2>1/2 토 · 수월봉, 그다음은?</h2>
+  <p class="lead">오늘 밤은 공항 쪽에서 자요</p>
   <ol class="tl">
-    <li class="slot" data-at="2027-01-02T09:30"><time>09:30</time><div><h3>수월봉 엉알해안</h3>
-      <p class="meta">고산파출소에 주차(주차장, 화장실). 자구내포구에서 수월봉까지 1km, 왕복 1시간쯤.</p>
-      <p class="note sea">블로그에 나온 낙석 통제는 2024년 11월 26일에 풀렸어요. 엉알해안길 입구부터 차귀도포구까지 2km를 걸을 수 있어요.</p>
-      <div class="acts"><a class="pill" href="https://map.naver.com/p/search/고산파출소">고산파출소</a><a class="pill" href="https://map.naver.com/p/search/수월봉 엉알해안">엉알해안</a></div>
+    <li class="slot" data-at="2027-01-02T09:30"><time>09:30</time><div><h3>수월봉 엉알해안</h3><p class="meta">고산파출소 주차 · 왕복 1시간</p>
+      <div class="acts"><a class="btn" href="https://map.naver.com/p/search/고산파출소"><svg class="i"><use href="#i-pin"/></svg>주차</a><a class="btn" href="https://map.naver.com/p/search/수월봉 엉알해안"><svg class="i"><use href="#i-pin"/></svg>엉알해안</a></div>
+      <details class="more"><summary>더보기</summary>
+        <p>블로그에 나온 낙석 통제는 2024년 11월 26일에 풀렸어요. 입구부터 차귀도포구까지 2km 다 걸을 수 있어요.</p>
+      </details>
     </div></li>
   </ol>
 
-  <div class="branch">
-    <span class="tag">아직 못 봤다면</span>
-    <h3>중꺾마, 서쪽에서 한 번 더</h3>
-    <ol class="tl">
-      <li class="slot" data-at="2027-01-02T12:00"><time>12:00</time><div><h3>점심</h3><p class="meta">어제 못 간 섬밥이나 하르방밀면</p></div></li>
-      <li class="slot" data-at="2027-01-02T13:00"><time>13:00</time><div><h3>노을해안로 다시</h3>
-        <p class="meta">바람이 세서 흰 파도가 많으면 동백 구경으로 바꿔요.</p>
-        <ul class="stops">
-          <li><span>카멜리아힐<small>08:30–18:00, 입장 마감 17:00 · 성인 12,000원 · 11~15시 붐빔</small></span><a class="pill" href="https://map.naver.com/p/search/카멜리아힐">지도</a></li>
-          <li><span>상창리 동백꽃길<small>무료</small></span><a class="pill" href="https://map.naver.com/p/search/상창리 동백꽃길">지도</a></li>
-        </ul>
-      </div></li>
-      <li class="slot sun" data-at="2027-01-02T17:38"><time>17:38</time><div><h3>해넘이, 모슬포에서 저녁</h3></div></li>
-      <li class="slot" data-at="2027-01-02T19:30"><time>19:30</time><div><h3>공항 근처 숙소로</h3><p class="meta">1시간쯤</p></div></li>
-    </ol>
-  </div>
-
-  <div class="branch">
-    <span class="tag">이미 봤다면</span>
-    <h3>역대급 운, 이번엔 동쪽 구좌로</h3>
-    <ol class="tl">
-      <li class="slot" data-at="2027-01-02T11:30"><time>11:30</time><div><h3>구좌로 이동</h3><p class="meta">1시간 30분쯤</p></div></li>
-      <li class="slot" data-at="2027-01-02T13:00"><time>13:00</time><div><h3>행원 해안</h3>
-        <ul class="stops">
-          <li><span>레이오버 (카페)<small>해맞이해안로 648 · 10:30–18:30 · 1층 창가</small></span><a class="pill" href="https://map.naver.com/p/search/해맞이해안로 648">지도</a></li>
-          <li><span>행원육상양식단지 앞 해안<small>해맞이해안로 680-24</small></span><a class="pill" href="https://map.naver.com/p/search/해맞이해안로 680-24">지도</a></li>
-          <li><span>토끼썸<small>해맞이해안로 1860 · 사장님 말로는 15~16시에 자주 보인대요</small></span><a class="pill" href="https://map.naver.com/p/search/해맞이해안로 1860">지도</a></li>
-        </ul>
-      </div></li>
-      <li class="slot" data-at="2027-01-02T18:00"><time>18:00</time><div><h3>함덕에서 저녁, 숙소</h3><p class="meta">공항까지 30분쯤</p></div></li>
-    </ol>
+  <div class="fork">
+    <input type="radio" name="fork" id="fA" checked>
+    <input type="radio" name="fork" id="fB">
+    <div class="seg"><label for="fA">아직 못 봤으면</label><label for="fB">이미 봤으면</label></div>
+    <div class="pane pA">
+      <ol class="tl">
+        <li class="slot" data-at="2027-01-02T12:00"><time>12:00</time><div><h3>점심</h3><p class="meta">어제 못 간 섬밥 or 하르방밀면</p></div></li>
+        <li class="slot" data-at="2027-01-02T13:00"><time>13:00</time><div><h3>중꺾마, 노을해안로 한 번 더</h3><p class="meta">바람 세면 동백 보러</p>
+          <div class="rail">
+            <a class="card" href="https://map.naver.com/p/search/카멜리아힐"><b>카멜리아힐</b><span>12,000원 · 막입장 17:00</span><span>11~15시 붐빔</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+            <a class="card" href="https://map.naver.com/p/search/상창리 동백꽃길"><b>상창리 동백꽃길</b><span>무료</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+          </div>
+        </div></li>
+        <li class="slot sun" data-at="2027-01-02T17:38"><time>17:38</time><div><h3>해넘이 → 모슬포 저녁</h3></div></li>
+        <li class="slot" data-at="2027-01-02T19:30"><time>19:30</time><div><h3>공항 쪽 숙소</h3><p class="meta">차로 1시간</p></div></li>
+      </ol>
+    </div>
+    <div class="pane pB">
+      <ol class="tl">
+        <li class="slot" data-at="2027-01-02T11:30"><time>11:30</time><div><h3>역대급 운, 동쪽 구좌로</h3><p class="meta">차로 1시간 30분</p></div></li>
+        <li class="slot" data-at="2027-01-02T13:00"><time>13:00</time><div><h3>행원 해안</h3><p class="meta">사장님 피셜 15~16시에 자주 보임(토끼썸)</p>
+          <div class="rail">
+            <a class="card" href="https://map.naver.com/p/search/해맞이해안로 648"><b>레이오버</b><span>카페 · 1층 창가</span><span>10:30–18:30</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+            <a class="card" href="https://map.naver.com/p/search/해맞이해안로 680-24"><b>행원양식단지 앞</b><span>해안</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+            <a class="card" href="https://map.naver.com/p/search/해맞이해안로 1860"><b>토끼썸</b><span>해맞이해안로 1860</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+          </div>
+        </div></li>
+        <li class="slot" data-at="2027-01-02T18:00"><time>18:00</time><div><h3>함덕 저녁 · 숙소</h3><p class="meta">공항까지 30분</p></div></li>
+      </ol>
+    </div>
   </div>
 </section>
 
 <section id="d3">
   <h2>1/3 일 · 출발</h2>
-  <p class="lead">05:15 기상은 억텐으로 버텨요. 연휴 끝 일요일이라 공항이 붐벼요.</p>
+  <p class="lead">새벽 기상은 억텐으로. 연휴 끝이라 공항 붐벼요</p>
   <ol class="tl">
-    <li class="slot" data-at="2027-01-03T05:15"><time>05:15</time><div><h3>기상</h3><p class="meta">함덕에서 잤으면 05:00</p></div></li>
-    <li class="slot" data-at="2027-01-03T06:00"><time>06:00</time><div><h3>렌터카 반납</h3><p class="meta">셔틀 타고 공항으로</p></div></li>
+    <li class="slot" data-at="2027-01-03T05:15"><time>05:15</time><div><h3>기상</h3><p class="meta">함덕이면 05:00</p></div></li>
+    <li class="slot" data-at="2027-01-03T06:00"><time>06:00</time><div><h3>렌터카 반납 → 셔틀</h3></div></li>
     <li class="slot" data-at="2027-01-03T06:30"><time>06:30</time><div><h3>공항 3층 출발층</h3></div></li>
     <li class="slot" data-at="2027-01-03T07:30"><time>07:30</time><div><h3>제주 출발</h3></div></li>
   </ol>
 </section>
 
 <section id="how">
-  <h2>돌고래 찾는 법</h2>
-  <p class="lead">서쪽 바다에 남방큰돌고래 약 120마리가 살아요(국립수산과학원, 2026). 다만 우리가 읽은 블로그에는 겨울에 해안에서 직접 봤다는 후기가 없었어요. 못 볼 수도 있어요. 그래도 제주 겨울 바다는 실컷 보니까 그것만으로 럭키비키예요.</p>
-  <ul class="plain">
-    <li>바다에 멈춰 서 있는 관광 배를 찾아요. 그 근처에 돌고래가 있을 때가 많아요.</li>
-    <li>사람들이 모여서 바다를 가리키고 있으면 그쪽을 봐요.</li>
-    <li>해안 가까운 바위 주변 바다를 천천히 훑어요.</li>
-    <li>바람이 약한 날을 골라요. 흰 파도가 일면 등지느러미를 알아보기 어려워요. 고산은 1월 평균 풍속이 9.7m/s이고, 하루 최대 풍속이 13.9m/s 이상인 날이 평년 15.6일이에요.</li>
-    <li>갯바위로 내려가지 말고 도로나 산책로에서 봐요. 사흘 모두 바닷물 높이 차이가 작은 때라 낮에도 물이 꽤 차 있어요.</li>
+  <h2>돌고래 찾는 팁</h2>
+  <p class="lead">서쪽 바다에 약 120마리. 근데 겨울 해안 목격 후기는 못 찾았어요. 못 봐도 겨울 바다 실컷 봤으면 럭키비키</p>
+  <ul class="rows">
+    <li><svg class="i"><use href="#i-boat"/></svg><span>멈춰 있는 투어 배 근처</span></li>
+    <li><svg class="i"><use href="#i-people"/></svg><span>사람들이 가리키는 쪽</span></li>
+    <li><svg class="i"><use href="#i-eye"/></svg><span>해안 가까운 바위 주변 바다</span></li>
+    <li><svg class="i"><use href="#i-wind"/></svg><span>바람 약한 날. 흰 파도 많으면 지느러미 안 보여요</span></li>
+    <li><svg class="i"><use href="#i-rock"/></svg><span>갯바위 말고 도로·산책로에서</span></li>
   </ul>
 
-  <h3 style="margin-top:1.5rem">물때 (모슬포)</h3>
-  <p class="meta">물때와 돌고래 출현의 관계는 공식 연구로 확인되지 않았어요. 참고만 해요.</p>
-  <table>
-    <thead><tr><th>날짜</th><th>물이 빠진 때</th><th>물이 찬 때</th></tr></thead>
-    <tbody class="num">
-      <tr><td>1/1</td><td>11:23, 23:58</td><td>05:43, 16:58</td></tr>
-      <tr><td>1/2</td><td>13:01</td><td>07:18, 18:01</td></tr>
-    </tbody>
-  </table>
-
-  <h3 style="margin-top:1.5rem">해안에서도 지켜야 해요</h3>
-  <ul class="plain">
-    <li>드론을 바다 표면 30m 안으로 띄우면 안 돼요.</li>
-    <li>먹이를 주거나 만지면 안 돼요.</li>
-    <li>어기면 과태료가 200만 원 이하예요. 법 조문의 대상이 "누구든지"여서 해안에서 보는 사람에게도 해당할 수 있어요.</li>
+  <h3 class="mt">이건 하면 안 돼요</h3>
+  <ul class="rows">
+    <li><svg class="i"><use href="#i-drone"/></svg><span>드론, 바다 30m 안으로</span></li>
+    <li><svg class="i"><use href="#i-hand"/></svg><span>먹이 주기 · 만지기</span></li>
+    <li><svg class="i"><use href="#i-won"/></svg><span>어기면 과태료 최대 200만 원</span></li>
   </ul>
-</section>
 
-<section id="src">
-  <h2>출처</h2>
-  <p class="lead">2026년 12월 18일에 정리했어요. 식당 영업과 렌터카 조건은 바뀔 수 있어요.</p>
-  <details>
-    <summary>공식 자료</summary>
+  <details class="src"><summary>물때 · 바람 데이터</summary>
+    <table>
+      <thead><tr><th>모슬포</th><th>물 빠짐</th><th>물 참</th></tr></thead>
+      <tbody class="num">
+        <tr><td>1/1</td><td>11:23, 23:58</td><td>05:43, 16:58</td></tr>
+        <tr><td>1/2</td><td>13:01</td><td>07:18, 18:01</td></tr>
+      </tbody>
+    </table>
+    <p class="meta">물때와 돌고래 출현의 관계는 공식 연구로 확인 안 됨. 사흘 다 물 높이 차이가 작은 때라 낮에도 물이 꽤 차 있어요.</p>
+    <p class="meta">고산 1월 평년: 평균 6.1℃, 평균 풍속 9.7m/s, 하루 최대 풍속 13.9m/s 이상인 날 15.6일.</p>
+    <p class="meta">드론·먹이 금지는 법 조문 대상이 "누구든지"라 해안에서 보는 사람도 해당될 수 있어요.</p>
+  </details>
+  <details class="src"><summary>공식 자료</summary>
     <ul>
-      <li><a href="https://astro.kasi.re.kr/life/pageView/9">한국천문연구원 일출·일몰 계산</a></li>
-      <li><a href="https://www.khoa.go.kr/swtc/main.do">국립해양조사원 조석 예보 (모슬포)</a></li>
+      <li><a href="https://astro.kasi.re.kr/life/pageView/9">한국천문연구원 일출·일몰</a></li>
+      <li><a href="https://www.khoa.go.kr/swtc/main.do">국립해양조사원 조석 예보</a></li>
       <li><a href="https://data.kma.go.kr/climate/average30Years/selectAverage30YearsList.do?pgmNo=188">기상청 평년값 (고산)</a></li>
-      <li><a href="https://www.law.go.kr/법령/해양생태계의보전및관리에관한법률">해양생태계법</a> · <a href="https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=50799&amp;bbsSeq=10&amp;menuSeq=971">해양수산부 보도자료 (2023)</a></li>
-      <li><a href="https://www.nifs.go.kr/news/actionNewsView.do?MENU_ID=M0000307&amp;NEWS_SEQ=4807">국립수산과학원 개체수 발표</a></li>
-      <li><a href="https://www.jeju.go.kr/geopark/community/notice.htm?act=view&amp;seq=1494181">제주 지질공원 엉알해안 통제 해제 공지</a></li>
+      <li><a href="https://www.law.go.kr/법령/해양생태계의보전및관리에관한법률">해양생태계법</a> · <a href="https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=50799&amp;bbsSeq=10&amp;menuSeq=971">해수부 보도자료 (2023)</a></li>
+      <li><a href="https://www.nifs.go.kr/news/actionNewsView.do?MENU_ID=M0000307&amp;NEWS_SEQ=4807">국립수산과학원 개체수</a></li>
+      <li><a href="https://www.jeju.go.kr/geopark/community/notice.htm?act=view&amp;seq=1494181">엉알해안 통제 해제 공지</a></li>
       <li><a href="https://bus.jeju.go.kr/">제주 버스정보시스템</a></li>
       <li><a href="https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000001195">Visit Jeju 카멜리아힐</a></li>
-      <li><a href="https://hpforbiddenforestexperience.com/jeju-si/">해리 포터: 금지된 숲 제주</a></li>
+      <li><a href="https://hpforbiddenforestexperience.com/jeju-si/">해리 포터: 금지된 숲</a></li>
     </ul>
   </details>
-  <details>
-    <summary>참고한 네이버 블로그 52편</summary>
+  <details class="src"><summary>참고한 블로그 52편</summary>
     <ul>
 <li><a href="https://blog.naver.com/aa870101/224485935880">제주 모슬포 홍마트 대방어 29,900원 내돈내산 솔직후기｜고등어회가 더 맛있었다 + 야생돌고래</a></li>
 <li><a href="https://blog.naver.com/annepick_/224501036428">제주 돌고래 핫스팟 6곳, 배 타지 않고 야생 돌고래를 만날 수 있는 해안 명소</a></li>
@@ -373,61 +409,50 @@ footer{padding:2rem 0 5rem;color:var(--muted);font-size:.85rem}
   </details>
 </section>
 
-<footer class="wrap">배를 타는 투어는 일부러 뺐어요. 돌고래를 만나면 거리를 두고 조용히 봐요.</footer>
+<footer>2026.12.18 기준 · 식당 영업과 렌터카 조건은 바뀔 수 있어요</footer>
 </main>
 
-<button id="jump" type="button" hidden>지금 일정 보기</button>
-
 <script>
-// 한국 시간 기준으로 출발까지 남은 날 또는 지금 일정을 보여준다
+// 한국 시간 기준: 출발 전엔 D-day, 여행 중엔 '지금' 일정 표시
 (function(){
-  var KST = '+09:00', now = Date.now();
-  var go = Date.parse('2026-12-31T18:45:00' + KST);
-  var back = Date.parse('2027-01-03T07:30:00' + KST);
-  var status = document.getElementById('status');
-  if (now < go) {
-    var days = Math.ceil((Date.parse('2026-12-31T00:00:00' + KST) - now) / 864e5);
-    status.textContent = days > 0 ? '출발까지 ' + days + '일' : '오늘 출발';
-  } else if (now <= back + 3600e3) {
-    status.textContent = '여행 중';
-    // 지금 시각보다 앞선 마지막 일정을 '지금'으로 표시
-    var cur = null;
+  var KST='+09:00', now=Date.now();
+  var go=Date.parse('2026-12-31T18:45:00'+KST), back=Date.parse('2027-01-03T07:30:00'+KST);
+  var orb=document.getElementById('orb');
+  if(now<go){
+    var d=Math.ceil((Date.parse('2026-12-31T00:00:00'+KST)-now)/864e5);
+    orb.textContent=d>0?'D-'+d:'D-DAY';
+  }else if(now<=back+3600e3){
+    var cur=null;
     document.querySelectorAll('.slot[data-at]').forEach(function(el){
-      if (Date.parse(el.dataset.at + ':00' + KST) <= now) cur = el;
+      if(Date.parse(el.dataset.at+':00'+KST)<=now && el.offsetParent) cur=el;
     });
-    if (cur) {
+    orb.textContent='지금';
+    if(cur){
       cur.classList.add('now');
-      var btn = document.getElementById('jump');
-      btn.hidden = false;
-      btn.onclick = function(){ cur.scrollIntoView({block:'center'}); };
+      orb.classList.add('go');
+      orb.setAttribute('aria-label','지금 일정으로 이동');
+      orb.onclick=function(){cur.scrollIntoView({block:'center'});};
     }
-  } else {
-    status.textContent = '다녀왔어요';
-  }
+  }else{ orb.textContent='끝'; }
 
-  // 준비 체크리스트를 이 기기에 저장
-  var KEY = 'jeju-dolphin-check';
-  var saved = {};
-  try { saved = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
-  document.querySelectorAll('.check input').forEach(function(box){
-    box.checked = !!saved[box.dataset.k];
-    box.addEventListener('change', function(){
-      saved[box.dataset.k] = box.checked;
-      try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
-    });
+  // 체크리스트를 이 기기에 저장
+  var KEY='jeju-dolphin-check', saved={};
+  try{saved=JSON.parse(localStorage.getItem(KEY))||{};}catch(e){}
+  document.querySelectorAll('.check input').forEach(function(b){
+    b.checked=!!saved[b.dataset.k];
+    b.addEventListener('change',function(){saved[b.dataset.k]=b.checked;try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(e){}});
   });
 
-  // 보고 있는 날짜를 상단 탭에 표시
-  var links = {};
-  document.querySelectorAll('nav a').forEach(function(a){ links[a.getAttribute('href').slice(1)] = a; });
-  var io = new IntersectionObserver(function(entries){
-    entries.forEach(function(en){
-      if (!en.isIntersecting) return;
-      Object.keys(links).forEach(function(id){ links[id].classList.toggle('on', id === en.target.id); });
-      links[en.target.id].scrollIntoView({inline:'nearest', block:'nearest'});
+  // 보고 있는 날짜를 위 달력에 표시
+  var links={};
+  document.querySelectorAll('nav a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a;});
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(en){
+      if(!en.isIntersecting)return;
+      Object.keys(links).forEach(function(id){links[id].classList.toggle('on',id===en.target.id);});
     });
-  }, {rootMargin:'-45% 0px -50% 0px'});
-  document.querySelectorAll('main section').forEach(function(s){ io.observe(s); });
+  },{rootMargin:'-40% 0px -55% 0px'});
+  document.querySelectorAll('main section').forEach(function(s){io.observe(s);});
 })();
 </script>
 </body>
