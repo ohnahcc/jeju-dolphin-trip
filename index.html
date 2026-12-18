@@ -131,6 +131,9 @@ details.src summary{cursor:pointer;font-weight:600;font-size:15px}
 details.src ul{font-size:13px;padding-left:1.1rem;color:var(--body)}
 details.src li{margin:.35rem 0}
 footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
+.bye{margin:0 0 .5rem;font-size:18px;font-weight:600;color:var(--ink)}
+.bus{display:flex;align-items:center;gap:.4rem;margin:.75rem 0 0;font-size:13px;color:var(--muted)}
+.bus svg.i{width:16px;height:16px}
 </style>
 </head>
 <body>
@@ -150,14 +153,15 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
   <symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 13V6.5a1.5 1.5 0 0 1 3 0V12m0-6.5v-1a1.5 1.5 0 0 1 3 0V12m0-6a1.5 1.5 0 0 1 3 0v7c0 4-2.5 7-6.5 7S5 17.5 4.5 15l-.5-2a1.5 1.5 0 0 1 2.8-1l1.2 2"/><path d="M4 4l16 16"/></symbol>
   <symbol id="i-won" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m7.5 8 2 8 2.5-6 2.5 6 2-8M7 11h10"/></symbol>
   <symbol id="i-tip" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3Z"/></symbol>
+  <symbol id="i-bus" viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="14" rx="3"/><path d="M5 11h14M8 20.5v-3M16 20.5v-3"/><circle cx="8.5" cy="14.5" r=".6"/><circle cx="15.5" cy="14.5" r=".6"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
 </svg>
 
 <header class="wrap">
   <h1>제주 서쪽,<br>돌고래 찾으러 감</h1>
-  <p class="sub">3박 4일 · 배 없이 해안에서만</p>
+  <p class="sub">배 없이 해안에서만, 찐텐으로 3박 4일</p>
   <div class="trip">
-    <div><small>어디</small><span>대정·한경 해안</span></div>
+    <div><small>숙소</small><span>대정 → 공항쪽</span></div>
     <div><small>언제</small><span class="num">12/31 – 1/3</span></div>
     <button class="orb num" id="orb" type="button" aria-label="여행 상태">D-?</button>
   </div>
@@ -165,6 +169,7 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
     <div class="fl"><small><svg class="i"><use href="#i-plane"/></svg>가는 편 · 12/31</small><b class="num">18:45</b><span>김포 → 제주 19:55</span></div>
     <div class="fl"><small><svg class="i" style="transform:scaleX(-1)"><use href="#i-plane"/></svg>오는 편 · 1/3</small><b class="num">07:30</b><span>06:30까지 공항</span></div>
   </div>
+  <p class="bus num"><svg class="i"><use href="#i-bus"/></svg>차 못 받으면 151-1번 22:30 공항 출발이 막차</p>
 </header>
 
 <nav aria-label="날짜">
@@ -192,7 +197,7 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
     <li><label><input type="checkbox" data-k="wind"><span><b>전날 밤 바람 예보</b><small>덜 부는 날에 해안 찾기 몰기</small></span></label></li>
   </ul>
   <details class="more"><summary>렌터카 더보기</summary>
-    <p>셔틀은 20시 전후에 끝나는 곳이 많고, 밤에 받으면 1~3만 원 더 받는 곳이 많아요(블로그 기준). 많은 업체가 08시부터 반납을 받아서 새벽 반납 되는지 꼭 물어봐요.</p>
+    <p>셔틀 20시쯤 끝 · 밤 인수 +1~3만 원 / 새벽 반납 되는지 꼭 물어보기</p>
   </details>
 </section>
 
@@ -204,7 +209,7 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
     <li class="slot" data-at="2026-12-31T19:55"><time>19:55</time><div><h3>제주 도착 → 렌터카</h3><p class="meta">1층으로 나가기</p></div></li>
     <li class="slot" data-at="2026-12-31T21:30"><time>21:30</time><div><h3>대정·사계 숙소</h3><p class="meta">차로 1시간</p>
       <details class="more"><summary>차 못 받으면?</summary>
-        <p>공항 버스 151번 21:45(운진항 23:00), 151-1번 22:30(운진항 23:40)이 사실상 막차. 블로그에 나온 26번은 버스정보시스템에 없어요.</p>
+        <p>151번 21:45 → 운진항 23:00 / 151-1번 22:30 → 23:40 (막차)</p>
       </details>
     </div></li>
   </ol>
@@ -212,12 +217,12 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
 
 <section id="d1">
   <h2>1/1 금 · 해돋이 + 돌고래</h2>
-  <p class="lead">오늘이 메인, 찐텐으로 가요</p>
+  <p class="lead">06:35 출발, 오늘이 메인</p>
   <ol class="tl">
-    <li class="slot sun" data-at="2027-01-01T06:50"><time>06:50</time><div><h3>형제섬 해돋이 07:38</h3><p class="meta">06:35 출발 · 주차 일찍 참</p>
+    <li class="slot sun" data-at="2027-01-01T06:50"><time>06:50</time><div><h3>형제섬 해돋이 07:38</h3><p class="meta">06:35 출발 · 07:20이면 만차일 수 있음</p>
       <div class="acts"><a class="btn" href="https://map.naver.com/p/search/형제해안로 192"><svg class="i"><use href="#i-pin"/></svg>지도</a></div>
       <details class="more"><summary>더보기</summary>
-        <p>07:10부터 밝아져요. 해 뜨는 시각은 수평선 기준이라 지형에 가려 조금 늦게 보일 수 있어요. 1월 평일에도 07:20에 만차였다는 후기가 있어요.</p>
+        <p>07:10 밝아짐 · 해는 지형 때문에 몇 분 늦게 보일 수 있어요</p>
       </details>
     </div></li>
     <li class="slot" data-at="2027-01-01T08:30"><time>08:30</time><div><h3>한라전복</h3><p class="meta">전복돌솥밥 12,000원 · 목 휴무</p>
@@ -259,7 +264,7 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
     <li class="slot" data-at="2027-01-02T09:30"><time>09:30</time><div><h3>수월봉 엉알해안</h3><p class="meta">고산파출소 주차 · 왕복 1시간</p>
       <div class="acts"><a class="btn" href="https://map.naver.com/p/search/고산파출소"><svg class="i"><use href="#i-pin"/></svg>주차</a><a class="btn" href="https://map.naver.com/p/search/수월봉 엉알해안"><svg class="i"><use href="#i-pin"/></svg>엉알해안</a></div>
       <details class="more"><summary>더보기</summary>
-        <p>블로그에 나온 낙석 통제는 2024년 11월 26일에 풀렸어요. 입구부터 차귀도포구까지 2km 다 걸을 수 있어요.</p>
+        <p>낙석 통제 풀림(2024.11.26) · 차귀도포구까지 2km 다 걸을 수 있어요</p>
       </details>
     </div></li>
   </ol>
@@ -271,7 +276,7 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
     <div class="pane pA">
       <ol class="tl">
         <li class="slot" data-at="2027-01-02T12:00"><time>12:00</time><div><h3>점심</h3><p class="meta">어제 못 간 섬밥 or 하르방밀면</p></div></li>
-        <li class="slot" data-at="2027-01-02T13:00"><time>13:00</time><div><h3>중꺾마, 노을해안로 한 번 더</h3><p class="meta">바람 세면 동백 보러</p>
+        <li class="slot" data-at="2027-01-02T13:00"><time>13:00</time><div><h3>노을해안로 한 번 더</h3><p class="meta">바람 세면 동백 보러</p>
           <div class="rail">
             <a class="card" href="https://map.naver.com/p/search/카멜리아힐"><b>카멜리아힐</b><span>12,000원 · 막입장 17:00</span><span>11~15시 붐빔</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
             <a class="card" href="https://map.naver.com/p/search/상창리 동백꽃길"><b>상창리 동백꽃길</b><span>무료</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
@@ -283,8 +288,8 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
     </div>
     <div class="pane pB">
       <ol class="tl">
-        <li class="slot" data-at="2027-01-02T11:30"><time>11:30</time><div><h3>역대급 운, 동쪽 구좌로</h3><p class="meta">차로 1시간 30분</p></div></li>
-        <li class="slot" data-at="2027-01-02T13:00"><time>13:00</time><div><h3>행원 해안</h3><p class="meta">사장님 피셜 15~16시에 자주 보임(토끼썸)</p>
+        <li class="slot" data-at="2027-01-02T11:30"><time>11:30</time><div><h3>동쪽 구좌로</h3><p class="meta">차로 1시간 30분</p></div></li>
+        <li class="slot" data-at="2027-01-02T13:00"><time>13:00</time><div><h3>행원 해안</h3><p class="meta">토끼썸 사장님: 15~16시에 자주 보임</p>
           <div class="rail">
             <a class="card" href="https://map.naver.com/p/search/해맞이해안로 648"><b>레이오버</b><span>카페 · 1층 창가</span><span>10:30–18:30</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
             <a class="card" href="https://map.naver.com/p/search/해맞이해안로 680-24"><b>행원양식단지 앞</b><span>해안</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
@@ -299,7 +304,7 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
 
 <section id="d3">
   <h2>1/3 일 · 출발</h2>
-  <p class="lead">새벽 기상은 억텐으로. 연휴 끝이라 공항 붐벼요</p>
+  <p class="lead">05:15 기상 · 연휴 끝이라 공항 붐빔</p>
   <ol class="tl">
     <li class="slot" data-at="2027-01-03T05:15"><time>05:15</time><div><h3>기상</h3><p class="meta">함덕이면 05:00</p></div></li>
     <li class="slot" data-at="2027-01-03T06:00"><time>06:00</time><div><h3>렌터카 반납 → 셔틀</h3></div></li>
@@ -310,12 +315,12 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
 
 <section id="how">
   <h2>돌고래 찾는 팁</h2>
-  <p class="lead">서쪽 바다에 약 120마리. 근데 겨울 해안 목격 후기는 못 찾았어요. 못 봐도 겨울 바다 실컷 봤으면 럭키비키</p>
+  <p class="lead">서쪽 바다에 약 120마리 · 겨울 해안 목격 후기는 못 찾음</p>
   <ul class="rows">
     <li><svg class="i"><use href="#i-boat"/></svg><span>멈춰 있는 투어 배 근처</span></li>
     <li><svg class="i"><use href="#i-people"/></svg><span>사람들이 가리키는 쪽</span></li>
     <li><svg class="i"><use href="#i-eye"/></svg><span>해안 가까운 바위 주변 바다</span></li>
-    <li><svg class="i"><use href="#i-wind"/></svg><span>바람 약한 날. 흰 파도 많으면 지느러미 안 보여요</span></li>
+    <li><svg class="i"><use href="#i-wind"/></svg><span>바람 약한 날 · 흰 파도 많으면 지느러미 안 보임</span></li>
     <li><svg class="i"><use href="#i-rock"/></svg><span>갯바위 말고 도로·산책로에서</span></li>
   </ul>
 
@@ -334,9 +339,9 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
         <tr><td>1/2</td><td>13:01</td><td>07:18, 18:01</td></tr>
       </tbody>
     </table>
-    <p class="meta">물때와 돌고래 출현의 관계는 공식 연구로 확인 안 됨. 사흘 다 물 높이 차이가 작은 때라 낮에도 물이 꽤 차 있어요.</p>
-    <p class="meta">고산 1월 평년: 평균 6.1℃, 평균 풍속 9.7m/s, 하루 최대 풍속 13.9m/s 이상인 날 15.6일.</p>
-    <p class="meta">드론·먹이 금지는 법 조문 대상이 "누구든지"라 해안에서 보는 사람도 해당될 수 있어요.</p>
+    <p class="meta">물때는 상관없음(근거 없음) · 바람 약한 날이 중요</p>
+    <p class="meta">고산 1월 평년: 평균 6.1℃ · 풍속 9.7m/s · 하루 최대 풍속 13.9m/s 이상 15.6일</p>
+    <p class="meta">드론·먹이 금지: 법 대상이 "누구든지"라 해안에서도 해당될 수 있어요</p>
   </details>
   <details class="src"><summary>공식 자료</summary>
     <ul>
@@ -409,7 +414,7 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
   </details>
 </section>
 
-<footer>2026.12.18 기준 · 식당 영업과 렌터카 조건은 바뀔 수 있어요</footer>
+<footer><p class="bye">못 봐도 겨울 바다 실컷 봤으면 럭키비키</p>2026.12.18 기준 · 식당 영업과 렌터카 조건은 바뀔 수 있어요</footer>
 </main>
 
 <script>
