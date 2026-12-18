@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>제주 서쪽, 돌고래 찾기 · 12/31–1/3</title>
+<meta name="description" content="배 안 타고 해안에서 남방큰돌고래 찾는 3박 4일">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+/* Airbnb DESIGN.md 토큰: 흰 바탕 + 잉크 + 단일 강조색(Rausch), 부드러운 모서리, 그림자 1단계 */
+:root{
+  --canvas:#fff; --soft:#f7f7f7; --strong:#f2f2f2;
+  --ink:#222; --body:#3f3f3f; --muted:#6a6a6a;
+  --hair:#ddd; --hair-soft:#ebebeb;
+  --rausch:#ff385c; --rausch-ink:#e00b41; --rausch-tint:#fff0f3;
+  --r-sm:8px; --r-md:14px; --r-lg:20px; --full:9999px;
+  --shadow:rgba(0,0,0,.02) 0 0 0 1px, rgba(0,0,0,.04) 0 2px 6px, rgba(0,0,0,.1) 0 4px 8px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--canvas);color:var(--ink);
+  font:400 16px/1.5 "Pretendard Variable",Pretendard,-apple-system,system-ui,Roboto,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  word-break:keep-all;overflow-wrap:anywhere}
+::selection{background:var(--rausch-tint)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:var(--r-sm)}
+.num,time{font-variant-numeric:tabular-nums}
+.wrap{max-width:40rem;margin:0 auto;padding:0 1.5rem}
+svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+/* 머리 */
+header{padding:2rem 0 1.25rem}
+h1{font-size:28px;line-height:1.3;font-weight:700;margin:0;letter-spacing:-.01em}
+.sub{margin:.25rem 0 0;color:var(--muted);font-size:14px}
+.maplink{display:inline-block;margin-top:.6rem;font-size:14px;font-weight:600;color:var(--rausch-ink);text-underline-offset:3px}
+/* 검색창 모양의 여행 요약 알약 + 원형 버튼 */
+.trip{display:flex;align-items:center;margin-top:1.25rem;border-radius:var(--full);box-shadow:var(--shadow);padding:.5rem .5rem .5rem 0;background:var(--canvas)}
+.trip div{flex:1;padding:0 1.1rem;min-width:0}
+.trip div+div{border-left:1px solid var(--hair)}
+.trip small{display:block;font-size:12px;font-weight:600;color:var(--ink)}
+.trip span{display:block;font-size:14px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.orb{flex:none;width:52px;height:52px;border-radius:var(--full);background:var(--rausch-ink);color:#fff;border:0;font:inherit;font-size:13px;font-weight:700;display:grid;place-content:center;line-height:1.1;text-align:center;cursor:default}
+.orb.go{cursor:pointer}
+.orb.go:active{background:#c10937}
+.flights{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:1rem}
+.fl{border:1px solid var(--hair);border-radius:var(--r-md);padding:.85rem 1rem}
+.fl small{display:flex;align-items:center;gap:.35rem;font-size:13px;color:var(--muted)}
+.fl small svg.i{width:16px;height:16px}
+.fl b{display:block;font-size:20px;font-weight:600;margin-top:.15rem}
+.fl span{font-size:13px;color:var(--muted)}
+
+/* 날짜 선택(달력 원형 칸) */
+nav{position:sticky;top:0;z-index:5;background:var(--canvas);border-bottom:1px solid var(--hair-soft)}
+nav ul{display:flex;justify-content:space-between;list-style:none;margin:0 auto;padding:.6rem 1rem;max-width:40rem}
+nav a{display:flex;flex-direction:column;align-items:center;gap:.15rem;text-decoration:none;color:var(--muted);font-size:12px;font-weight:500;min-width:44px}
+nav a b{display:grid;place-content:center;width:40px;height:40px;border-radius:var(--full);font-size:15px;font-weight:600;color:var(--ink)}
+nav a b svg.i{width:18px;height:18px}
+nav a:hover b{background:var(--strong)}
+nav a.on b{background:var(--ink);color:#fff}
+nav a.on{color:var(--ink);font-weight:600}
+
+section{padding:1.75rem 0 1rem;scroll-margin-top:5rem}
+section[hidden]{display:none}
+section:last-of-type{border-bottom:0}
+h2{font-size:22px;line-height:1.25;font-weight:600;margin:0;letter-spacing:-.02em}
+.lead{margin:.3rem 0 1.25rem;color:var(--muted);font-size:14px}
+h3{font-size:16px;font-weight:600;margin:0;line-height:1.35}
+
+/* 시간표: 한 줄 제목 + 한 줄 메타 */
+ol.tl{list-style:none;margin:0;padding:0}
+.slot{display:grid;grid-template-columns:3.25rem minmax(0,1fr);gap:.25rem .75rem;padding:.85rem 0}
+.slot>time{font-size:14px;font-weight:600;padding-top:.1rem}
+.slot.sun>time{color:var(--rausch-ink)}
+.meta{color:var(--muted);font-size:14px;margin:.1rem 0 0}
+.slot.now{position:relative}
+.slot.now::before{content:"";position:absolute;inset:0 -.75rem;border-radius:var(--r-md);background:var(--rausch-tint);z-index:-1}
+.slot.now>time::after{content:"지금";display:block;margin-top:.25rem;width:2.4rem;text-align:center;font-size:11px;font-weight:600;color:#fff;background:var(--rausch-ink);border-radius:var(--full)}
+.acts{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem}
+.btn{display:inline-flex;align-items:center;gap:.3rem;height:34px;padding:0 .85rem;border-radius:var(--full);border:1px solid var(--hair);font-size:13px;font-weight:500;text-decoration:none;color:var(--ink);white-space:nowrap}
+.btn:hover{border-color:var(--ink)}
+.btn svg.i{width:15px;height:15px}
+details.more{margin-top:.35rem}
+details.more summary{cursor:pointer;font-size:13px;font-weight:600;text-decoration:underline;text-underline-offset:3px;list-style:none;display:inline-block}
+details.more summary::-webkit-details-marker{display:none}
+details.more[open] summary{margin-bottom:.35rem}
+details.more p{margin:.25rem 0;font-size:14px;color:var(--body)}
+
+/* 장소 카드: 가로로 넘기기 */
+.rail{display:flex;gap:.75rem;overflow-x:auto;scroll-snap-type:x mandatory;margin:.75rem -1.5rem 0 calc(-3.25rem - .75rem);padding:.25rem 1.5rem .75rem calc(3.25rem + .75rem);scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.card{flex:0 0 11.5rem;scroll-snap-align:start;border:1px solid var(--hair);border-radius:var(--r-md);padding:.9rem;display:flex;flex-direction:column;gap:.15rem;text-decoration:none;color:var(--ink);background:var(--canvas)}
+.card:hover{box-shadow:var(--shadow);border-color:transparent}
+.card .no{font-size:12px;font-weight:600;color:var(--muted)}
+.card b{font-size:15px;font-weight:600}
+.card span{font-size:13px;color:var(--muted)}
+.card em{margin-top:auto;padding-top:.5rem;font-style:normal;font-size:13px;font-weight:600;display:flex;align-items:center;gap:.25rem}
+.card em svg.i{width:14px;height:14px}
+
+/* 갈림길 탭 */
+.fork{margin-top:1rem}
+.fork input{position:absolute;opacity:0;pointer-events:none}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--strong);border-radius:var(--full);padding:4px}
+.seg label{text-align:center;padding:.55rem .5rem;border-radius:var(--full);font-size:14px;font-weight:500;color:var(--muted);cursor:pointer}
+#fA:checked~.seg label[for=fA],#fB:checked~.seg label[for=fB]{background:var(--canvas);color:var(--ink);font-weight:600;box-shadow:var(--shadow)}
+#fA:focus-visible~.seg label[for=fA],#fB:focus-visible~.seg label[for=fB]{outline:2px solid var(--ink)}
+.fork .pane{display:none;padding-top:.5rem}
+#fA:checked~.pA,#fB:checked~.pB{display:block}
+
+/* 체크리스트 */
+ul.check{list-style:none;margin:0;padding:0}
+ul.check label{display:flex;gap:.85rem;align-items:flex-start;padding:.75rem 0;cursor:pointer}
+ul.check input{appearance:none;flex:none;width:22px;height:22px;margin:.05rem 0 0;border:1.5px solid #b0b0b0;border-radius:6px;display:grid;place-content:center;background:var(--canvas)}
+ul.check input:checked{background:var(--rausch);border-color:var(--rausch)}
+ul.check input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2.2px 2.2px 0;transform:translateY(-1px) rotate(45deg)}
+ul.check input:checked+span b{text-decoration:line-through;color:var(--muted)}
+ul.check b{font-weight:500}
+ul.check small{display:block;color:var(--muted);font-size:13px}
+
+/* 팁: 아이콘 + 한 줄 */
+ul.rows{list-style:none;margin:0;padding:0}
+ul.rows li{display:flex;gap:1rem;align-items:flex-start;padding:.7rem 0}
+ul.rows li svg.i{width:24px;height:24px;margin-top:.05rem}
+h3.mt{margin-top:1.75rem;margin-bottom:.25rem}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:.5rem 0}
+th,td{padding:.5rem .25rem;text-align:left;border-bottom:1px solid var(--hair-soft)}
+th{font-weight:600;color:var(--muted);font-size:13px}
+details.src{border-top:1px solid var(--hair-soft);padding:.85rem 0}
+details.src summary{cursor:pointer;font-weight:600;font-size:15px}
+details.src ul{font-size:13px;padding-left:1.1rem;color:var(--body)}
+details.src li{margin:.35rem 0}
+footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
+.bye{margin:0 0 .5rem;font-size:18px;font-weight:600;color:var(--ink)}
+.bus{display:flex;align-items:center;gap:.4rem;margin:.75rem 0 0;font-size:13px;color:var(--muted)}
+.bus svg.i{width:16px;height:16px}
+</style>
+</head>
+<body>
+<!-- 아이콘 묶음: 같은 선 굵기로 직접 그린 SVG -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M10.5 3.5 12 10l7 3.5v2l-7-1.5-.5 4 2 1.5v1.5l-3.5-1-3.5 1V20l2-1.5-.5-4-7 1.5v-2L10 10l.5-6.5a1 1 0 0 1 2 0"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h3.5l1.5 4-2 1.5a11 11 0 0 0 6.5 6.5l1.5-2 4 1.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-fin" viewBox="0 0 24 24"><path d="M3 17c3 0 4-1.5 6-1.5s3 1.5 6 1.5 4-1.5 6-1.5"/><path d="M8 15.5C9 10 12 6 17 5c-1.5 3-2 6.5-1 10.5"/></symbol>
+  <symbol id="i-boat" viewBox="0 0 24 24"><path d="M3 14h18l-2.5 5h-13Z"/><path d="M12 14V4l6 7h-6"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><path d="m15 9 6-3"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 9h11a3 3 0 1 0-3-3"/><path d="M3 15h15a3 3 0 1 1-3 3"/><path d="M3 12h7"/></symbol>
+  <symbol id="i-rock" viewBox="0 0 24 24"><path d="M3 19h18l-4-8-3 3-3-6-4 6Z"/><path d="M4 5l16 14" /></symbol>
+  <symbol id="i-drone" viewBox="0 0 24 24"><rect x="9" y="10" width="6" height="4" rx="1"/><path d="M9 11 5.5 7.5M15 11l3.5-3.5M9 13l-3.5 3.5M15 13l3.5 3.5"/><path d="M3 7.5h5M16 7.5h5M3 16.5h5M16 16.5h5"/><path d="M4 4l16 16"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 13V6.5a1.5 1.5 0 0 1 3 0V12m0-6.5v-1a1.5 1.5 0 0 1 3 0V12m0-6a1.5 1.5 0 0 1 3 0v7c0 4-2.5 7-6.5 7S5 17.5 4.5 15l-.5-2a1.5 1.5 0 0 1 2.8-1l1.2 2"/><path d="M4 4l16 16"/></symbol>
+  <symbol id="i-won" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m7.5 8 2 8 2.5-6 2.5 6 2-8M7 11h10"/></symbol>
+  <symbol id="i-tip" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3Z"/></symbol>
+  <symbol id="i-bus" viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="14" rx="3"/><path d="M5 11h14M8 20.5v-3M16 20.5v-3"/><circle cx="8.5" cy="14.5" r=".6"/><circle cx="15.5" cy="14.5" r=".6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<header class="wrap">
+  <h1>제주 서쪽,<br>돌고래 찾으러 감</h1>
+  <p class="sub">배 없이 해안에서만, 찐텐으로 3박 4일</p>
+  <a class="maplink" href="./">지도로 보기 →</a>
+  <div class="trip">
+    <div><small>숙소</small><span>대정 → 공항쪽</span></div>
+    <div><small>언제</small><span class="num">12/31 – 1/3</span></div>
+    <button class="orb num" id="orb" type="button" aria-label="여행 상태">D-?</button>
+  </div>
+  <div class="flights">
+    <div class="fl"><small><svg class="i"><use href="#i-plane"/></svg>가는 편 · 12/31</small><b class="num">18:45</b><span>김포 → 제주 19:55</span></div>
+    <div class="fl"><small><svg class="i" style="transform:scaleX(-1)"><use href="#i-plane"/></svg>오는 편 · 1/3</small><b class="num">07:30</b><span>06:30까지 공항</span></div>
+  </div>
+  <p class="bus num"><svg class="i"><use href="#i-bus"/></svg>차 못 받으면 151-1번 22:30 공항 출발이 막차</p>
+</header>
+
+<nav aria-label="날짜">
+  <ul>
+    <li><a href="#prep"><b><svg class="i"><use href="#i-check"/></svg></b>준비</a></li>
+    <li><a href="#d0"><b class="num">31</b>목</a></li>
+    <li><a href="#d1"><b>1</b>금</a></li>
+    <li><a href="#d2"><b>2</b>토</a></li>
+    <li><a href="#d3"><b>3</b>일</a></li>
+    <li><a href="#how"><b><svg class="i"><use href="#i-tip"/></svg></b>팁</a></li>
+  </ul>
+</nav>
+
+<main class="wrap">
+
+<section id="prep">
+  <h2>출발 전 체크</h2>
+  <p class="lead">누르면 체크, 이 폰에만 저장돼요</p>
+  <ul class="check">
+    <li><label><input type="checkbox" data-k="car"><span><b>렌터카 예약</b><small>밤 인수 + 1/3 새벽 6시 반납 되는 곳</small></span></label></li>
+    <li><label><input type="checkbox" data-k="stay"><span><b>숙소 예약</b><small>추천 위치: 대정·사계 2박 + 공항 근처나 함덕 1박</small></span></label></li>
+    <li><label><input type="checkbox" data-k="gear"><span><b>쌍안경 · 바람막이 · 장갑 · 핫팩</b></span></label></li>
+    <li><label><input type="checkbox" data-k="wind"><span><b>전날 밤 바람 예보</b><small>덜 부는 날에 해안 찾기 몰기</small></span></label></li>
+  </ul>
+  <details class="more"><summary>렌터카 더보기</summary>
+    <p>셔틀 20시쯤 끝 · 밤 인수 +1~3만 원 / 새벽 반납 되는지 꼭 물어보기</p>
+  </details>
+</section>
+
+<section id="d0">
+  <h2>12/31 목 · 도착</h2>
+  <p class="lead">도착하면 바로 숙소로</p>
+  <ol class="tl">
+    <li class="slot" data-at="2026-12-31T18:45"><time>18:45</time><div><h3>김포 출발</h3></div></li>
+    <li class="slot" data-at="2026-12-31T19:55"><time>19:55</time><div><h3>제주 도착 → 렌터카</h3><p class="meta">1층으로 나가기</p></div></li>
+    <li class="slot" data-at="2026-12-31T21:30"><time>21:30</time><div><h3>숙소 (대정·사계 쪽)</h3><p class="meta">차로 1시간</p>
+      <details class="more"><summary>차 못 받으면?</summary>
+        <p>151번 21:45 → 운진항 23:00 / 151-1번 22:30 → 23:40 (막차)</p>
+      </details>
+    </div></li>
+  </ol>
+</section>
+
+<section id="d1">
+  <h2>1/1 금 · 해돋이 + 돌고래</h2>
+  <p class="lead">06:35 출발, 오늘이 메인</p>
+  <ol class="tl">
+    <li class="slot sun" data-at="2027-01-01T06:50"><time>06:50</time><div><h3>형제섬 해돋이 07:38</h3><p class="meta">06:35 출발 · 07:20이면 만차일 수 있음</p>
+      <div class="acts"><a class="btn" href="https://map.naver.com/p/search/형제해안로 192"><svg class="i"><use href="#i-pin"/></svg>지도</a></div>
+      <details class="more"><summary>더보기</summary>
+        <p>07:10 밝아짐 · 해는 지형 때문에 몇 분 늦게 보일 수 있어요</p>
+      </details>
+    </div></li>
+    <li class="slot" data-at="2027-01-01T08:30"><time>08:30</time><div><h3>아침</h3><p class="meta">추천 위치: 사계·대정 쪽</p></div></li>
+    
+    <li class="slot" data-at="2027-01-01T10:30"><time>10:30</time><div><h3>송악산 둘레길에서 돌고래 찾기</h3><p class="meta">2.8km · 1시간 · 바다 쪽 계속 보기</p>
+      <div class="acts"><a class="btn" href="https://map.naver.com/p/search/송악산 둘레길"><svg class="i"><use href="#i-pin"/></svg>지도</a></div>
+    </div></li>
+    <li class="slot" data-at="2027-01-01T12:00"><time>12:00</time><div><h3>점심</h3><p class="meta">추천 위치: 모슬포항 근처</p></div></li>
+    <li class="slot" data-at="2027-01-01T13:00"><time>13:00</time><div><h3>노을해안로 돌고래 찾기</h3><p class="meta">북 → 남 · 한 곳에서 1~2시간 버티기</p>
+      <div class="rail">
+        <a class="card" href="https://map.naver.com/p/search/신도포구"><span class="no">1</span><b>신도포구</b><span>주차 · 화장실</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+        <a class="card" href="https://map.naver.com/p/search/노을해안로 434"><span class="no">2</span><b>오롯이온당</b><span>카페</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+        <a class="card" href="https://map.naver.com/p/search/영락리방파제"><span class="no">3</span><b>영락리방파제</b><span>방파제</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+        <a class="card" href="https://map.naver.com/p/search/노을해안로 288"><span class="no">4</span><b>CU 영락해안도로점</b><span>2층에서 보기</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+        <a class="card" href="https://map.naver.com/p/search/노을해안로 96"><span class="no">5</span><b>바당미술관</b><span>노을해안로 96</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+        <a class="card" href="https://map.naver.com/p/search/일과리 그네"><span class="no">6</span><b>일과리 그네</b><span>해안 그네</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+      </div>
+    </div></li>
+    <li class="slot sun" data-at="2027-01-01T17:38"><time>17:38</time><div><h3>해넘이</h3><p class="meta">해 지면 찾기 끝</p></div></li>
+    <li class="slot" data-at="2027-01-01T18:30"><time>18:30</time><div><h3>저녁</h3><p class="meta">추천 위치: 모슬포항 근처</p></div></li>
+    
+  </ol>
+</section>
+
+<section id="d2">
+  <h2>1/2 토 · 수월봉, 그다음은?</h2>
+  <p class="lead">오늘 밤은 공항 쪽에서 자요</p>
+  <ol class="tl">
+    <li class="slot" data-at="2027-01-02T09:30"><time>09:30</time><div><h3>수월봉 엉알해안</h3><p class="meta">고산파출소 주차 · 왕복 1시간</p>
+      <div class="acts"><a class="btn" href="https://map.naver.com/p/search/고산파출소"><svg class="i"><use href="#i-pin"/></svg>주차</a><a class="btn" href="https://map.naver.com/p/search/수월봉 엉알해안"><svg class="i"><use href="#i-pin"/></svg>엉알해안</a></div>
+      <details class="more"><summary>더보기</summary>
+        <p>낙석 통제 풀림(2024.11.26) · 차귀도포구까지 2km 다 걸을 수 있어요</p>
+      </details>
+    </div></li>
+  </ol>
+
+  <div class="fork">
+    <input type="radio" name="fork" id="fA" checked>
+    <input type="radio" name="fork" id="fB">
+    <div class="seg"><label for="fA">아직 못 봤으면</label><label for="fB">이미 봤으면</label></div>
+    <div class="pane pA">
+      <ol class="tl">
+        <li class="slot" data-at="2027-01-02T12:00"><time>12:00</time><div><h3>점심</h3><p class="meta">추천 위치: 고산·모슬포 쪽</p></div></li>
+        <li class="slot" data-at="2027-01-02T13:00"><time>13:00</time><div><h3>노을해안로 한 번 더</h3><p class="meta">어제 안 간 지점 위주로</p></div></li>
+        <li class="slot sun" data-at="2027-01-02T17:38"><time>17:38</time><div><h3>해넘이 → 저녁</h3><p class="meta">추천 위치: 모슬포 쪽, 먹고 공항 쪽으로</p></div></li>
+        <li class="slot" data-at="2027-01-02T19:30"><time>19:30</time><div><h3>숙소 (공항 근처)</h3><p class="meta">차로 1시간</p></div></li>
+      </ol>
+    </div>
+    <div class="pane pB">
+      <ol class="tl">
+        <li class="slot" data-at="2027-01-02T11:30"><time>11:30</time><div><h3>동쪽 구좌로</h3><p class="meta">차로 1시간 30분</p></div></li>
+        <li class="slot" data-at="2027-01-02T13:00"><time>13:00</time><div><h3>행원 해안</h3><p class="meta">토끼썸 사장님: 15~16시에 자주 보임</p>
+          <div class="rail">
+            <a class="card" href="https://map.naver.com/p/search/해맞이해안로 648"><b>레이오버</b><span>카페 · 1층 창가</span><span>10:30–18:30</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+            <a class="card" href="https://map.naver.com/p/search/해맞이해안로 680-24"><b>행원양식단지 앞</b><span>해안</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+            <a class="card" href="https://map.naver.com/p/search/해맞이해안로 1860"><b>토끼썸</b><span>해맞이해안로 1860</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
+          </div>
+        </div></li>
+        <li class="slot" data-at="2027-01-02T18:00"><time>18:00</time><div><h3>저녁 · 숙소 (함덕 쪽)</h3><p class="meta">공항까지 30분</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="d3">
+  <h2>1/3 일 · 출발</h2>
+  <p class="lead">05:15 기상 · 연휴 끝이라 공항 붐빔</p>
+  <ol class="tl">
+    <li class="slot" data-at="2027-01-03T05:15"><time>05:15</time><div><h3>기상</h3><p class="meta">함덕이면 05:00</p></div></li>
+    <li class="slot" data-at="2027-01-03T06:00"><time>06:00</time><div><h3>렌터카 반납 → 셔틀</h3></div></li>
+    <li class="slot" data-at="2027-01-03T06:30"><time>06:30</time><div><h3>공항 3층 출발층</h3></div></li>
+    <li class="slot" data-at="2027-01-03T07:30"><time>07:30</time><div><h3>제주 출발</h3></div></li>
+  </ol>
+</section>
+
+<section id="how">
+  <h2>돌고래 찾는 팁</h2>
+  <p class="lead">서쪽 바다에 약 120마리 · 겨울 해안 목격 후기는 못 찾음</p>
+  <ul class="rows">
+    <li><svg class="i"><use href="#i-boat"/></svg><span>멈춰 있는 투어 배 근처</span></li>
+    <li><svg class="i"><use href="#i-people"/></svg><span>사람들이 가리키는 쪽</span></li>
+    <li><svg class="i"><use href="#i-eye"/></svg><span>해안 가까운 바위 주변 바다</span></li>
+    <li><svg class="i"><use href="#i-wind"/></svg><span>바람 약한 날 · 흰 파도 많으면 지느러미 안 보임</span></li>
+    <li><svg class="i"><use href="#i-rock"/></svg><span>갯바위 말고 도로·산책로에서</span></li>
+  </ul>
+
+  <h3 class="mt">이건 하면 안 돼요</h3>
+  <ul class="rows">
+    <li><svg class="i"><use href="#i-drone"/></svg><span>드론, 바다 30m 안으로</span></li>
+    <li><svg class="i"><use href="#i-hand"/></svg><span>먹이 주기 · 만지기</span></li>
+    <li><svg class="i"><use href="#i-won"/></svg><span>어기면 과태료 최대 200만 원</span></li>
+  </ul>
+
+  <details class="src"><summary>물때 · 바람 데이터</summary>
+    <table>
+      <thead><tr><th>모슬포</th><th>물 빠짐</th><th>물 참</th></tr></thead>
+      <tbody class="num">
+        <tr><td>1/1</td><td>11:23, 23:58</td><td>05:43, 16:58</td></tr>
+        <tr><td>1/2</td><td>13:01</td><td>07:18, 18:01</td></tr>
+      </tbody>
+    </table>
+    <p class="meta">물때는 상관없음(근거 없음) · 바람 약한 날이 중요</p>
+    <p class="meta">고산 1월 평년: 평균 6.1℃ · 풍속 9.7m/s · 하루 최대 풍속 13.9m/s 이상 15.6일</p>
+    <p class="meta">드론·먹이 금지: 법 대상이 "누구든지"라 해안에서도 해당될 수 있어요</p>
+  </details>
+  <details class="src"><summary>공식 자료</summary>
+    <ul>
+      <li><a href="https://astro.kasi.re.kr/life/pageView/9">한국천문연구원 일출·일몰</a></li>
+      <li><a href="https://www.khoa.go.kr/swtc/main.do">국립해양조사원 조석 예보</a></li>
+      <li><a href="https://data.kma.go.kr/climate/average30Years/selectAverage30YearsList.do?pgmNo=188">기상청 평년값 (고산)</a></li>
+      <li><a href="https://www.law.go.kr/법령/해양생태계의보전및관리에관한법률">해양생태계법</a> · <a href="https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=50799&amp;bbsSeq=10&amp;menuSeq=971">해수부 보도자료 (2023)</a></li>
+      <li><a href="https://www.nifs.go.kr/news/actionNewsView.do?MENU_ID=M0000307&amp;NEWS_SEQ=4807">국립수산과학원 개체수</a></li>
+      <li><a href="https://www.jeju.go.kr/geopark/community/notice.htm?act=view&amp;seq=1494181">엉알해안 통제 해제 공지</a></li>
+      <li><a href="https://bus.jeju.go.kr/">제주 버스정보시스템</a></li>
+    </ul>
+  </details>
+  <details class="src"><summary>참고한 블로그 52편</summary>
+    <ul>
+<li><a href="https://blog.naver.com/aa870101/224485935880">제주 모슬포 홍마트 대방어 29,900원 내돈내산 솔직후기｜고등어회가 더 맛있었다 + 야생돌고래</a></li>
+<li><a href="https://blog.naver.com/annepick_/224501036428">제주 돌고래 핫스팟 6곳, 배 타지 않고 야생 돌고래를 만날 수 있는 해안 명소</a></li>
+<li><a href="https://blog.naver.com/carrot_1128/224488192219">배 타지 않고 해안가에서 야생 돌고래 만나는 가장 확률 높은 스팟(자세한 후기 &amp; 방법 설명)</a></li>
+<li><a href="https://blog.naver.com/harupapa_in_jesus/224419890495">[제주도여행] 14탄 제주·Jeju(미영이네 고등어회, 제주 서쪽 해안도로 돌고래 드라이브)</a></li>
+<li><a href="https://blog.naver.com/helloiam__/224011994866">제주 남쪽 가볼 만한 곳 돌고래 스팟 영락리방파제, 고산일과해안도로</a></li>
+<li><a href="https://blog.naver.com/jdvalley/224400981456">남방 큰돌고래 이동통로에서 만나는 돌고래들의 신나는 물놀이</a></li>
+<li><a href="https://blog.naver.com/kangsan2005/221433196427">집 근처 해안가 걷기와 돌고래</a></li>
+<li><a href="https://blog.naver.com/khkcute/224240505035">제주 영락리 방파제 돌고래 스팟 운 좋으면 공짜로 보는 야생 돌고래 명당 후기</a></li>
+<li><a href="https://blog.naver.com/mialove89/224430953040">제주에서 야생 돌고래 보고 싶다면?</a></li>
+<li><a href="https://blog.naver.com/mou2774/224495612752">제주 대정읍 노을해안로, 제주에서 가장 아름다운 노을과 돌고래를 만나는 서쪽 여행 명소</a></li>
+<li><a href="https://blog.naver.com/sittungsuttung/224214494459">[2월 제주 2박3일 코스 DAY 2] 제주 서쪽 코스(돌고래 스팟 꿀팁 바닷길 포토존 주소 지도 공유)</a></li>
+<li><a href="https://blog.naver.com/with2seo/224405308058">[제주/신도리] 제주 돌고래 볼 수 있는 곳 | 남방큰돌고래 실제로 3번 본 후기</a></li>
+<li><a href="https://blog.naver.com/yeeun9753/224512919731">제주도 돌고래 스팟 서귀포 대정읍 야생 돌고래 보는 곳 🐬</a></li>
+<li><a href="https://blog.naver.com/9unique/224443006579">제주 수월봉 지질트레일 엉알해안 제주도 일몰 명소</a></li>
+<li><a href="https://blog.naver.com/chansung405501/224458027561">제주 동쪽 여행, 해안도로 드라이브 코스, 행원육상양식단지, 오저여</a></li>
+<li><a href="https://blog.naver.com/crystal_1215/224463363302">제주여행 5일차(26.9.30)</a></li>
+<li><a href="https://blog.naver.com/goodjcs/224513233936">제주 차귀도 유람선 타는 곳 앞 자구내 포구 반건조 오징어에 캔맥주 한 잔</a></li>
+<li><a href="https://blog.naver.com/histo95/224496338876">제주여행6 - 다크 투어리즘의 본고장 제주 『알뜨르비행장』</a></li>
+<li><a href="https://blog.naver.com/jejudian_blog/223970472589">엉알해안에서 만난 노을과 돌고래 제주 서쪽의 황혼 주차</a></li>
+<li><a href="https://blog.naver.com/jejusch/224512794269">2026~2027 제주 겨울여행, 요즘 즐기는 버킷리스트 30가지Jeju Winter Bucket List: 30 Amazing Things to Do in Jeju Island</a></li>
+<li><a href="https://blog.naver.com/kimsukku0000/224508456688">제주도 구좌읍 오션뷰 대형카페 레이오버 LAYOVER</a></li>
+<li><a href="https://blog.naver.com/krystalday92/224123644723">제주 동쪽 돌고래 출몰장소 스팟 위치</a></li>
+<li><a href="https://blog.naver.com/nanoom23/224259914750">제주 동쪽 돌고래 만난 애견동반 카페 레이오버</a></li>
+<li><a href="https://blog.naver.com/pull6140/224319955757">고산일과해안도로 제주 서쪽 바다 드라이브와 돌고래 명소</a></li>
+<li><a href="https://blog.naver.com/shimmery_day/224310112164">[제주] 운 좋으면 돌고래도 볼 수 있는 동쪽 카페☕️</a></li>
+<li><a href="https://blog.naver.com/zxcvbnm1284/223858080093">제주 아이랑 걷기좋은 길-수월봉 지질트레일코스, 엉알해안산책로(주차 정보,소요시간)</a></li>
+<li><a href="https://blog.naver.com/daddyview/224520759778">제주 모슬포 오션뷰 카페 &lt;수애기베이커리&gt; 제주돌고래카페!</a></li>
+<li><a href="https://blog.naver.com/easygoingyolo/224481255483">[제주도 맛집] 광고 없이도 현지인, 연예인들이 줄을 선다는 45년차 제주방어맛집 ,11월 1일 부터 마라도특대방어 개시! : 부두식당</a></li>
+<li><a href="https://blog.naver.com/gyj09/224455852640">제주 새해 해맞이 명소 &#x27;형제섬&#x27; 앞 사계해변 일출과 일몰이 아름 다운 곳!</a></li>
+<li><a href="https://blog.naver.com/heera1217/223416598770">[4월 제주 1일차] 신창풍차해안도로 드라이브, 비오는날 송악산둘레길 한바퀴 소요시간, 미영이네식당 제주도 고등어회 추천</a></li>
+<li><a href="https://blog.naver.com/jeju_gabodam/224491475776">서귀포 대정 오션뷰 한우, 제주가보담 갈비한마리세트 소개</a></li>
+<li><a href="https://blog.naver.com/jejubony/224519492088">제주 해돋이 명소 2027 일출 시간, 성산일출봉·광치기해변·지미봉·도두봉 / 도민 비밀 스팟 공개</a></li>
+<li><a href="https://blog.naver.com/jolieys/221298349632">[제주도/서귀포시/대정읍]옥돔식당(2018.12.1부터 가격인상)</a></li>
+<li><a href="https://blog.naver.com/khkim4444/223527240496">서귀포 &#x27;형제섬&#x27; 일출 그리고 &#x27;사계해변&#x27; 장노출 출사1</a></li>
+<li><a href="https://blog.naver.com/luckylog7/224465568336">제주 대정읍 아침식사 내돈내산, 현지인 추천 모슬포한라전복 본점</a></li>
+<li><a href="https://blog.naver.com/scarlett_yjs/224183761360">[26제주여행] 사계해변에서 형제섬 일출</a></li>
+<li><a href="https://blog.naver.com/sjkang912/224509220160">2027 해돋이 시간, 1월 1일 지역별 일출 시각 총정리 (서울 7시 47분·독도 7시 26분, 정동진·간절곶 명소와 12월 31일 해넘이까지)</a></li>
+<li><a href="https://blog.naver.com/taroong/224447799404">제주 돌고래  힐링 투어 근처_모슬포항 맛집_한식뷔페 섬밥</a></li>
+<li><a href="https://blog.naver.com/uleee_/224214093337">2026.03.06 한라전복 (제주도 대정읍)</a></li>
+<li><a href="https://blog.naver.com/1sweet3/224519160450">제주 동백꽃 보러 갈까? 이제 시작인 서쪽 명소 5곳</a></li>
+<li><a href="https://blog.naver.com/aran922/224273226952">제주도 9시 밤도착 무인 인수 추가금 없는 가성비 제주야렌트카</a></li>
+<li><a href="https://blog.naver.com/cool1475/224506988634">제주 겨울 1박2일 코스｜서쪽만 돌아도 동백·감귤·한라산 설경 다 보는 일정</a></li>
+<li><a href="https://blog.naver.com/dh_jejurent/224412970207">제주공항 심야 도착인데 렌트카 괜찮을까요? | 야간배차 이용 가이드 | 뉴대한렌트카 제주렌트카</a></li>
+<li><a href="https://blog.naver.com/gadian123/224516900903">2026 제주 동백꽃 명소 추천 5곳, 카멜리아힐·휴애리 입장료와 12월 개화 시기 정리</a></li>
+<li><a href="https://blog.naver.com/gyeegi77539/224515052644">12월 제주도 갈만한곳, 제주 서쪽 겨울여행 코스 추천</a></li>
+<li><a href="https://blog.naver.com/jcropen/224518506550">제주 서쪽 가볼만한곳 코스, 동백포레스트까지</a></li>
+<li><a href="https://blog.naver.com/marin0728/224455983678">[제주 가족여행] 대구공항 밤비행기 출발｜제주공항 렌트카 셔틀 위치 &amp; 5인 가성비 숙소 노블레스 제주 호텔</a></li>
+<li><a href="https://blog.naver.com/pull6140/224179888684">서건도 물때 맞추면 열리는 바닷길 서귀포 자연 명소</a></li>
+<li><a href="https://blog.naver.com/semosisun/224511867021">[제주 겨울여행] 2박3일 코스 총정리｜동백·성산·애월 동선, 맛집, 주차까지</a></li>
+<li><a href="https://blog.naver.com/sharehows/224516234644">제주공항 출발 3층 도착 1층 헷갈릴 때, 하루 210편 국내선 1시간 전 도착과 밤 9시 이후 버스 택시</a></li>
+<li><a href="https://blog.naver.com/travel416/224513068243">제주 겨울 가볼만한곳 카멜리아힐 동백꽃 명소 동백꽃 개화시기</a></li>
+<li><a href="https://blog.naver.com/trygirl86/224226109078">[제주도 렌트카] 밤 9시 이후 제주 도착? 렌트카 예약 쉽지 않아요!</a></li>
+    </ul>
+  </details>
+</section>
+
+<footer><p class="bye">못 봐도 겨울 바다 실컷 봤으면 럭키비키</p>2026.12.18 기준 · 밥·구경·숙소는 위치만 추천</footer>
+</main>
+
+<script>
+// 한국 시간 기준: 출발 전엔 D-day, 여행 중엔 오늘 탭과 '지금' 일정 표시
+(function(){
+  var KST='+09:00', now=Date.now();
+  var go=Date.parse('2026-12-31T18:45:00'+KST), back=Date.parse('2027-01-03T07:30:00'+KST);
+  var orb=document.getElementById('orb');
+  var nav=document.querySelector('nav');
+  var secs=[].slice.call(document.querySelectorAll('main section'));
+  var links={};
+  document.querySelectorAll('nav a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a;});
+
+  // 탭 하나만 보이기
+  function show(id, scroll){
+    if(!document.getElementById(id)) id='prep';
+    secs.forEach(function(sec){sec.hidden=sec.id!==id;});
+    Object.keys(links).forEach(function(k){
+      links[k].classList.toggle('on',k===id);
+      if(k===id) links[k].setAttribute('aria-current','page'); else links[k].removeAttribute('aria-current');
+    });
+    history.replaceState(null,'','#'+id);
+    if(scroll && nav.getBoundingClientRect().top<0) window.scrollTo(0, nav.offsetTop);
+  }
+  Object.keys(links).forEach(function(k){
+    links[k].addEventListener('click',function(e){e.preventDefault();show(k,true);});
+  });
+
+  // 갈림길에서 고르지 않은 쪽 일정은 '지금' 후보에서 뺀다
+  function onBranch(el){
+    var p=el.closest('.pane');
+    return !p || document.getElementById(p.classList.contains('pA')?'fA':'fB').checked;
+  }
+
+  var start=location.hash.slice(1);
+  if(now<go){
+    var d=Math.ceil((Date.parse('2026-12-31T00:00:00'+KST)-now)/864e5);
+    orb.textContent=d>0?'D-'+d:'D-DAY';
+  }else if(now<=back+3600e3){
+    var cur=null;
+    document.querySelectorAll('.slot[data-at]').forEach(function(el){
+      if(Date.parse(el.dataset.at+':00'+KST)<=now && onBranch(el)) cur=el;
+    });
+    orb.textContent='지금';
+    if(cur){
+      var day=cur.closest('section').id;
+      cur.classList.add('now');
+      if(!start) start=day;
+      orb.classList.add('go');
+      orb.setAttribute('aria-label','지금 일정으로 이동');
+      orb.onclick=function(){show(day);cur.scrollIntoView({block:'center'});};
+    }
+  }else{ orb.textContent='끝'; }
+  show(start||'prep', false);
+
+  // 체크리스트를 이 기기에 저장
+  var KEY='jeju-dolphin-check', saved={};
+  try{saved=JSON.parse(localStorage.getItem(KEY))||{};}catch(e){}
+  document.querySelectorAll('.check input').forEach(function(b){
+    b.checked=!!saved[b.dataset.k];
+    b.addEventListener('change',function(){saved[b.dataset.k]=b.checked;try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(e){}});
+  });
+})();
+</script>
+</body>
+</html>
