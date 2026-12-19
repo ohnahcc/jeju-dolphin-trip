@@ -164,13 +164,13 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
   <p class="sub">배 없이 해안에서만, 찐텐으로 3박 4일</p>
   <a class="maplink" href="./">지도로 보기 →</a>
   <div class="trip">
-    <div><small>숙소</small><span>남원 → 공항쪽</span></div>
+    <div><small>숙소</small><span>위미 → 연동</span></div>
     <div><small>언제</small><span class="num">12/31 – 1/3</span></div>
     <button class="orb num" id="orb" type="button" aria-label="여행 상태">D-?</button>
   </div>
   <div class="flights">
     <div class="fl"><small><svg class="i"><use href="#i-plane"/></svg>가는 편 · 12/31</small><b class="num">18:45</b><span>김포 → 제주 19:55</span></div>
-    <div class="fl"><small><svg class="i" style="transform:scaleX(-1)"><use href="#i-plane"/></svg>오는 편 · 1/3</small><b class="num">07:30</b><span>06:30까지 공항</span></div>
+    <div class="fl"><small><svg class="i" style="transform:scaleX(-1)"><use href="#i-plane"/></svg>오는 편 · 1/3</small><b class="num">07:30</b><span>06:00까지 공항</span></div>
   </div>
 </header>
 
@@ -191,71 +191,58 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
   <h2>출발 전 체크</h2>
   <p class="lead">누르면 체크, 이 폰에만 저장돼요</p>
   <ul class="check">
-    <li><label><input type="checkbox" data-k="car" checked><span><b>렌터카 예약</b><small>아반떼 25년 · 12/31 밤 인수 → 1/2 밤 반납</small></span></label></li>
+    <li><label><input type="checkbox" data-k="car" checked><span><b>렌터카 예약</b><small>아반떼 25년 · 12/31 밤 인수 → 1/2 21:00까지 반납</small></span></label></li>
+    <li><label><input type="checkbox" data-k="pickup"><span><b>인수 시간 20:20–20:30으로</b><small>키오스크는 예약 20분 전부터 열려요 · 실물 면허증 챙기기</small></span></label></li>
+    <li><label><input type="checkbox" data-k="cdw"><span><b>완전면책 들었는지 확인</b><small>체인 없이 눈길 사고는 보장 안 될 수 있어요</small></span></label></li>
     <li><label><input type="checkbox" data-k="stay" checked><span><b>숙소 12/31–1/2</b><small>콴도제주 (남원 위미) · 늦은 체크인 미리 말하기</small></span></label></li>
-    <li><label><input type="checkbox" data-k="stay2"><span><b>숙소 1/2 밤</b><small>공항 근처 · 아침에 택시 10분 거리</small></span></label></li>
+    <li><label><input type="checkbox" data-k="stay2"><span><b>숙소 1/2 밤</b><small>연동 도령로 근처 · 차고지에서 걸어가고 공항은 택시 10분</small></span></label></li>
+    <li><label><input type="checkbox" data-k="bar"><span><b>위미로 예약 (12/31 밤)</b><small>0507-1393-3017 · 예약하면 새벽 2시까지</small></span></label></li>
+    <li><label><input type="checkbox" data-k="call"><span><b>식당 영업 전화로 확인</b><small>12/31·1/1 영업시간 확인된 곳이 하나도 없어요</small></span></label></li>
+    <li><label><input type="checkbox" data-k="ins"><span><b>여행자보험 (지연·결항 특약)</b><small>11~12월에 강풍으로 수십 편 결항된 날이 있었어요</small></span></label></li>
     <li><label><input type="checkbox" data-k="gear"><span><b>쌍안경 · 바람막이 · 장갑 · 핫팩</b></span></label></li>
     <li><label><input type="checkbox" data-k="wind"><span><b>전날 밤 바람 예보</b><small>덜 부는 날로 해안 일정 몰기</small></span></label></li>
   </ul>
   <details class="more"><summary>렌터카 더보기</summary>
-    <p>셔틀 20시쯤 끝 · 밤 인수 +1~3만 원 / 1/2 반납도 셔틀 끝나기 전에</p>
+    <p>엔젤렌트카 셔틀: 공항 1층 5번 출구 → 횡단보도 → 5구역 14번 · 20분 간격 (20시 넘으면 30분) · 셔틀 안 오면 064-744-1401</p>
+    <p>밤엔 516도로·번영로 말고 평화로로 (결빙)</p>
   </details>
 </section>
 
 <section id="d0">
   <h2>12/31 목 · 도착</h2>
-  <p class="lead">도착하면 바로 숙소로</p>
+  <p class="lead">차 받으면 바로 숙소, 밥은 위미에서</p>
   <ol class="tl">
     <li class="slot" data-at="2026-12-31T18:45"><time>18:45</time><div><h3>김포 출발</h3></div></li>
-    <li class="slot" data-at="2026-12-31T19:55"><time>19:55</time><div><h3>제주 도착 → 렌터카</h3><p class="meta">1층으로 나가기</p></div></li>
-    <li class="slot" data-at="2026-12-31T21:30"><time>21:30</time><div><h3>콴도제주 (남원 위미)</h3><p class="meta">차로 1시간</p>
-    </div></li>
+    <li class="slot" data-at="2026-12-31T19:55"><time>19:55</time><div><h3>제주 도착 → 렌터카 셔틀</h3><p class="meta">1층 5번 출구 → 5구역 14번</p></div></li>
+    <li class="slot" data-at="2026-12-31T21:00"><time>21:00</time><div><h3>렌터카 인수 → 평화로</h3><p class="meta">1시간 10~20분 · 516도로·번영로는 밤에 피하기</p></div></li>
+    <li class="slot" data-at="2026-12-31T22:30"><time>22:30</time><div><h3>콴도제주 체크인</h3><p class="meta">남원 위미</p><div class="acts"><a class="btn" href="https://map.naver.com/p/search/서귀포시 남원읍 태위로151번길 14-12"><svg class="i"><use href="#i-pin"/></svg>지도</a></div></div></li>
+    <li class="slot" data-at="2026-12-31T22:45"><time>22:45</time><div><h3>밥 · 걸어서 술집이나 전화 포장</h3><p class="meta">추천: 위미로에서 카운트다운 · 피곤하면 BBQ 포장</p><div class="rail"><a class="card" href="https://map.naver.com/p/search/태위로 94-37"><b>위미로</b><span>위미항 앞 호프</span><span>15–24시 · 예약 시 2시</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a><a class="card" href="https://map.naver.com/p/search/위미중앙로 199"><b>주야진</b><span>숙성회 · 문어튀김</span><span>17–24시</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a><a class="card" href="https://map.naver.com/p/search/BBQ 남원점"><b>BBQ 남원점</b><span>포장 · 01시까지</span><span>30분 전 전화</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a><a class="card" href="https://map.naver.com/p/search/위미중앙로196번길 13"><b>일송회수산</b><span>회 포장 · 23시까지</span><span>064-764-0094</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a><a class="card" href="https://map.naver.com/p/search/치킨나라 위미점"><b>치킨나라 위미점</b><span>숙소에서 제일 가까움</span><span>전화 주문</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a></div><details class="more"><summary>더보기</summary><p>앱 배달은 거의 안 돼요 · 회 먹을 거면 차 받자마자 일송회수산에 전화 · 12/31 영업은 낮에 전화로 확인</p></details></div></li>
   </ol>
 </section>
 
 <section id="d1">
   <h2>1/1 금 · 해돋이 + 돌고래</h2>
-  <p class="lead">05:45 출발, 오늘이 메인</p>
+  <p class="lead">06:20 출발, 오늘이 메인</p>
   <ol class="tl">
-    <li class="slot sun" data-at="2027-01-01T06:50"><time>06:50</time><div><h3>형제섬 해돋이 07:38</h3><p class="meta">남원에서 05:45 출발 · 07:20이면 만차일 수 있음</p>
-      <div class="acts"><a class="btn" href="https://map.naver.com/p/search/형제해안로 192"><svg class="i"><use href="#i-pin"/></svg>지도</a></div>
-      <details class="more"><summary>더보기</summary>
-        <p>07:10 밝아짐 · 해는 지형 때문에 몇 분 늦게 보일 수 있어요</p>
-      </details>
-    </div></li>
-    <li class="slot" data-at="2027-01-01T08:30"><time>08:30</time><div><h3>아침</h3><p class="meta">추천 위치: 사계·대정 쪽</p></div></li>
-    
-    <li class="slot" data-at="2027-01-01T10:30"><time>10:30</time><div><h3>송악산 둘레길에서 돌고래 찾기</h3><p class="meta">2.8km · 1시간 · 바다 쪽 계속 보기</p>
-      <div class="acts"><a class="btn" href="https://map.naver.com/p/search/송악산 둘레길"><svg class="i"><use href="#i-pin"/></svg>지도</a></div>
-    </div></li>
-    <li class="slot" data-at="2027-01-01T12:00"><time>12:00</time><div><h3>점심</h3><p class="meta">추천 위치: 모슬포항 근처</p></div></li>
-    <li class="slot" data-at="2027-01-01T13:00"><time>13:00</time><div><h3>노을해안로 돌고래 찾기</h3><p class="meta">북 → 남 · 한 곳에서 1~2시간 버티기</p>
-      <div class="rail">
-        <a class="card" href="https://map.naver.com/p/search/신도포구"><span class="no">1</span><b>신도포구</b><span>주차 · 화장실</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
-        <a class="card" href="https://map.naver.com/p/search/노을해안로 434"><span class="no">2</span><b>오롯이온당</b><span>카페</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
-        <a class="card" href="https://map.naver.com/p/search/영락리방파제"><span class="no">3</span><b>영락리방파제</b><span>방파제</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
-        <a class="card" href="https://map.naver.com/p/search/노을해안로 288"><span class="no">4</span><b>CU 영락해안도로점</b><span>2층에서 보기</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
-        <a class="card" href="https://map.naver.com/p/search/노을해안로 96"><span class="no">5</span><b>바당미술관</b><span>노을해안로 96</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
-        <a class="card" href="https://map.naver.com/p/search/일과리 그네"><span class="no">6</span><b>일과리 그네</b><span>해안 그네</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
-      </div>
-    </div></li>
+    <li class="slot sun" data-at="2027-01-01T06:20"><time>06:20</time><div><h3>위미항 동쪽 해돋이 07:38</h3><p class="meta">숙소에서 가까움 · 작년엔 06:30 마을 해맞이 (떡국)</p><div class="acts"><a class="btn" href="https://map.naver.com/p/search/위미항"><svg class="i"><use href="#i-pin"/></svg>지도</a></div><details class="more"><summary>더보기</summary><p>2027년 행사는 아직 확인 안 됐어요</p></details></div></li>
+    <li class="slot" data-at="2027-01-01T08:00"><time>08:00</time><div><h3>서쪽으로</h3><p class="meta">차로 1시간 30분</p></div></li>
+    <li class="slot" data-at="2027-01-01T09:30"><time>09:30</time><div><h3>아침 · 미향해장국 모슬포본점</h3><p class="meta">06–15시 · 선지해장국</p><div class="acts"><a class="btn" href="https://map.naver.com/p/search/미향해장국 모슬포본점"><svg class="i"><use href="#i-pin"/></svg>지도</a></div></div></li>
+    <li class="slot" data-at="2027-01-01T10:00"><time>10:00</time><div><h3>노을해안로 돌고래 찾기</h3><p class="meta">북 → 남 천천히 · 사람 모여 있으면 서기</p><div class="rail"><a class="card" href="https://map.naver.com/p/search/신도포구"><b>신도포구</b><span>주차 · 화장실</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a><a class="card" href="https://map.naver.com/p/search/노을해안로 434"><b>오롯이온당</b><span>카페</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a><a class="card" href="https://map.naver.com/p/search/영락리방파제"><b>영락리방파제</b><span>제일 많이 본 곳</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a><a class="card" href="https://map.naver.com/p/search/노을해안로 288"><b>CU 영락해안도로점</b><span>2층에서 보기</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a><a class="card" href="https://map.naver.com/p/search/노을해안로 96"><b>바당미술관</b><span>노을해안로 96</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a><a class="card" href="https://map.naver.com/p/search/일과리 그네"><b>일과리 그네</b><span>해안 그네</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a></div><details class="more"><summary>더보기</summary><p>미쁜제과 (신도리 한옥 빵집)는 오전에 · 저녁이면 품절</p></details></div></li>
+    <li class="slot" data-at="2027-01-01T12:00"><time>12:00</time><div><h3>점심 · 신도어촌계식당</h3><p class="meta">신도포구 앞 · 대안: 모슬포 덕승식당</p><div class="acts"><a class="btn" href="https://map.naver.com/p/search/신도어촌계식당"><svg class="i"><use href="#i-pin"/></svg>지도</a><a class="btn" href="https://map.naver.com/p/search/덕승식당 모슬포"><svg class="i"><use href="#i-pin"/></svg>덕승식당</a></div></div></li>
+    <li class="slot" data-at="2027-01-01T13:00"><time>13:00</time><div><h3>영락리방파제에서 버티기</h3><p class="meta">겨울 목격 후기는 14시쯤과 해 지기 전 · 쉴 곳: 핀스 (11–19시)</p><div class="acts"><a class="btn" href="https://map.naver.com/p/search/영락리방파제"><svg class="i"><use href="#i-pin"/></svg>영락리</a><a class="btn" href="https://map.naver.com/p/search/노을해안로532번길 8"><svg class="i"><use href="#i-pin"/></svg>핀스</a></div></div></li>
     <li class="slot sun" data-at="2027-01-01T17:38"><time>17:38</time><div><h3>해넘이</h3><p class="meta">해 지면 찾기 끝</p></div></li>
-    <li class="slot" data-at="2027-01-01T18:30"><time>18:30</time><div><h3>저녁</h3><p class="meta">추천 위치: 모슬포항 근처 · 숙소까지 1시간 10분</p></div></li>
-    
+    <li class="slot" data-at="2027-01-01T18:30"><time>18:30</time><div><h3>저녁 · 서귀포 시내</h3><p class="meta">차로 40분 · 기운네흑돼지 (10–22시) · 흑돼지해물삼합 (LO 21:30)</p><div class="acts"><a class="btn" href="https://map.naver.com/p/search/기운네흑돼지 본점"><svg class="i"><use href="#i-pin"/></svg>기운네</a><a class="btn" href="https://map.naver.com/p/search/흑돼지해물삼합 서귀포"><svg class="i"><use href="#i-pin"/></svg>해물삼합</a></div><details class="more"><summary>더보기</summary><p>연휴엔 일찍 닫을 수 있어서 두 곳 다 알아 두기 · 다 닫았으면 서귀포 차이나타운 (24시)</p></details></div></li>
+    <li class="slot" data-at="2027-01-01T20:30"><time>20:30</time><div><h3>숙소</h3><p class="meta">차로 30분</p></div></li>
   </ol>
 </section>
 
 <section id="d2">
   <h2>1/2 토 · 수월봉, 그다음은?</h2>
-  <p class="lead">밤엔 차 반납하고 공항 근처에서 자요</p>
+  <p class="lead">밤 9시까지 차 반납, 연동에서 자요</p>
   <ol class="tl">
-    <li class="slot" data-at="2027-01-02T08:10"><time>08:10</time><div><h3>체크아웃 → 출발</h3><p class="meta">수월봉까지 1시간 20분</p></div></li>
-    <li class="slot" data-at="2027-01-02T09:30"><time>09:30</time><div><h3>수월봉 엉알해안</h3><p class="meta">고산파출소 주차 · 왕복 1시간</p>
-      <div class="acts"><a class="btn" href="https://map.naver.com/p/search/고산파출소"><svg class="i"><use href="#i-pin"/></svg>주차</a><a class="btn" href="https://map.naver.com/p/search/수월봉 엉알해안"><svg class="i"><use href="#i-pin"/></svg>엉알해안</a></div>
-      <details class="more"><summary>더보기</summary>
-        <p>낙석 통제 풀림(2024.11.26) · 차귀도포구까지 2km 다 걸을 수 있어요</p>
-      </details>
-    </div></li>
+    <li class="slot" data-at="2027-01-02T08:10"><time>08:10</time><div><h3>체크아웃 → 출발</h3><p class="meta">수월봉까지 1시간 30분</p></div></li>
+    <li class="slot" data-at="2027-01-02T09:40"><time>09:40</time><div><h3>수월봉 엉알해안</h3><p class="meta">고산파출소 주차 · 왕복 1시간 · 바다 계속 보기</p><div class="acts"><a class="btn" href="https://map.naver.com/p/search/고산파출소"><svg class="i"><use href="#i-pin"/></svg>주차</a><a class="btn" href="https://map.naver.com/p/search/수월봉 엉알해안"><svg class="i"><use href="#i-pin"/></svg>엉알해안</a></div><details class="more"><summary>더보기</summary><p>낙석 통제 풀림(2024.11.26) · 바람 세면 아래 해안길은 빼고 위에서 보기</p></details></div></li>
+    <li class="slot" data-at="2027-01-02T11:30"><time>11:30</time><div><h3>점심 · 제주돔베막국수</h3><p class="meta">11–14시 · 일찍 가기 · 월 휴무</p><div class="acts"><a class="btn" href="https://map.naver.com/p/search/제주돔베막국수"><svg class="i"><use href="#i-pin"/></svg>지도</a><a class="btn" href="https://map.naver.com/p/search/수월봉 가마솥 순대국"><svg class="i"><use href="#i-pin"/></svg>순대국</a></div><details class="more"><summary>더보기</summary><p>대안: 수월봉 가마솥 순대국 (08–20시, 목 휴무)</p></details></div></li>
   </ol>
 
   <div class="fork">
@@ -264,24 +251,20 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
     <div class="seg"><label for="fA">아직 못 봤으면</label><label for="fB">이미 봤으면</label></div>
     <div class="pane pA">
       <ol class="tl">
-        <li class="slot" data-at="2027-01-02T12:00"><time>12:00</time><div><h3>점심</h3><p class="meta">추천 위치: 고산·모슬포 쪽</p></div></li>
-        <li class="slot" data-at="2027-01-02T13:00"><time>13:00</time><div><h3>노을해안로 한 번 더</h3><p class="meta">어제 안 간 데 위주로</p></div></li>
-        <li class="slot sun" data-at="2027-01-02T17:38"><time>17:38</time><div><h3>해넘이 → 공항 쪽으로</h3><p class="meta">차로 1시간 · 저녁 추천 위치: 공항·제주시 쪽</p></div></li>
-        <li class="slot" data-at="2027-01-02T19:30"><time>19:30</time><div><h3>렌터카 반납 → 숙소</h3><p class="meta">셔틀로 공항 → 공항 근처 숙소</p></div></li>
+    <li class="slot" data-at="2027-01-02T12:30"><time>12:30</time><div><h3>노을해안로 한 번 더</h3><p class="meta">어제 안 간 데 위주로</p></div></li>
+    <li class="slot sun" data-at="2027-01-02T17:38"><time>17:38</time><div><h3>해넘이 → 연동으로</h3><p class="meta">차로 1시간</p></div></li>
+    <li class="slot" data-at="2027-01-02T19:00"><time>19:00</time><div><h3>숙소에 짐 → 저녁</h3><p class="meta">대춘해장국 공항점 (LO 20:10) · 식당 마요네즈 (21시까지)</p><div class="acts"><a class="btn" href="https://map.naver.com/p/search/대춘해장국 공항점"><svg class="i"><use href="#i-pin"/></svg>대춘해장국</a><a class="btn" href="https://map.naver.com/p/search/제주시 다랑곶3길 18"><svg class="i"><use href="#i-pin"/></svg>마요네즈</a></div></div></li>
+    <li class="slot" data-at="2027-01-02T20:30"><time>20:30</time><div><h3>렌터카 반납 → 숙소</h3><p class="meta">도령로 차고지 · 21시까지 · 숙소까지 걸어서</p><details class="more"><summary>더보기</summary><p>저녁에 항공편 결항 확인 · 결항이면 다음 비행기부터 잡고, 렌터카 연장은 반납 2시간 전까지 연락</p></details></div></li>
       </ol>
     </div>
     <div class="pane pB">
       <ol class="tl">
-        <li class="slot" data-at="2027-01-02T11:30"><time>11:30</time><div><h3>동쪽 구좌로</h3><p class="meta">차로 1시간 30분</p></div></li>
-        <li class="slot" data-at="2027-01-02T13:00"><time>13:00</time><div><h3>행원 해안</h3><p class="meta">토끼썸 사장님: 15~16시에 자주 보임</p>
-          <div class="rail">
-            <a class="card" href="https://map.naver.com/p/search/해맞이해안로 648"><b>레이오버</b><span>카페 · 1층 창가</span><span>10:30–18:30</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
-            <a class="card" href="https://map.naver.com/p/search/해맞이해안로 680-24"><b>행원양식단지 앞</b><span>해안</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
-            <a class="card" href="https://map.naver.com/p/search/해맞이해안로 1860"><b>토끼썸</b><span>해맞이해안로 1860</span><em><svg class="i"><use href="#i-pin"/></svg>지도</em></a>
-          </div>
-        </div></li>
-        <li class="slot" data-at="2027-01-02T17:30"><time>17:30</time><div><h3>공항 쪽으로</h3><p class="meta">차로 50분 · 저녁 추천 위치: 공항·제주시 쪽</p></div></li>
-        <li class="slot" data-at="2027-01-02T19:30"><time>19:30</time><div><h3>렌터카 반납 → 숙소</h3><p class="meta">셔틀로 공항 → 공항 근처 숙소</p></div></li>
+    <li class="slot" data-at="2027-01-02T12:30"><time>12:30</time><div><h3>판포포구</h3><p class="meta">물 맑은 포구</p><div class="acts"><a class="btn" href="https://map.naver.com/p/search/판포포구"><svg class="i"><use href="#i-pin"/></svg>지도</a></div></div></li>
+    <li class="slot" data-at="2027-01-02T13:30"><time>13:30</time><div><h3>금능 · 협재</h3><p class="meta">비양도 보이는 해변 · 카페</p><div class="acts"><a class="btn" href="https://map.naver.com/p/search/금능해수욕장"><svg class="i"><use href="#i-pin"/></svg>금능</a><a class="btn" href="https://map.naver.com/p/search/협재해수욕장"><svg class="i"><use href="#i-pin"/></svg>협재</a></div></div></li>
+    <li class="slot" data-at="2027-01-02T15:30"><time>15:30</time><div><h3>구엄리 돌염전</h3><p class="meta">애월 · 공항 가는 길</p><div class="acts"><a class="btn" href="https://map.naver.com/p/search/구엄리 돌염전"><svg class="i"><use href="#i-pin"/></svg>지도</a></div></div></li>
+    <li class="slot sun" data-at="2027-01-02T17:38"><time>17:38</time><div><h3>애월에서 해넘이 → 연동으로</h3><p class="meta">차로 30분</p></div></li>
+    <li class="slot" data-at="2027-01-02T19:00"><time>19:00</time><div><h3>숙소에 짐 → 저녁</h3><p class="meta">대춘해장국 공항점 (LO 20:10) · 식당 마요네즈 (21시까지)</p><div class="acts"><a class="btn" href="https://map.naver.com/p/search/대춘해장국 공항점"><svg class="i"><use href="#i-pin"/></svg>대춘해장국</a><a class="btn" href="https://map.naver.com/p/search/제주시 다랑곶3길 18"><svg class="i"><use href="#i-pin"/></svg>마요네즈</a></div></div></li>
+    <li class="slot" data-at="2027-01-02T20:30"><time>20:30</time><div><h3>렌터카 반납 → 숙소</h3><p class="meta">도령로 차고지 · 21시까지 · 숙소까지 걸어서</p><details class="more"><summary>더보기</summary><p>저녁에 항공편 결항 확인 · 결항이면 다음 비행기부터 잡고, 렌터카 연장은 반납 2시간 전까지 연락</p></details></div></li>
       </ol>
     </div>
   </div>
@@ -289,18 +272,17 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
 
 <section id="d3">
   <h2>1/3 일 · 출발</h2>
-  <p class="lead">05:40 기상 · 연휴 끝이라 공항 붐빔</p>
+  <p class="lead">05:40 택시 · 연휴 끝이라 공항 붐빔</p>
   <ol class="tl">
-    <li class="slot" data-at="2027-01-03T05:40"><time>05:40</time><div><h3>기상</h3></div></li>
-    <li class="slot" data-at="2027-01-03T06:10"><time>06:10</time><div><h3>숙소 → 공항</h3><p class="meta">택시 10분</p></div></li>
-    <li class="slot" data-at="2027-01-03T06:30"><time>06:30</time><div><h3>공항 3층 출발층</h3></div></li>
+    <li class="slot" data-at="2027-01-03T05:40"><time>05:40</time><div><h3>숙소 → 공항</h3><p class="meta">택시 10분 · 전날 밤 카카오T 예약</p></div></li>
+    <li class="slot" data-at="2027-01-03T06:00"><time>06:00</time><div><h3>공항 3층 출발층</h3><p class="meta">1시간 30분 전 도착</p></div></li>
     <li class="slot" data-at="2027-01-03T07:30"><time>07:30</time><div><h3>제주 출발</h3></div></li>
   </ol>
 </section>
 
 <section id="how">
   <h2>돌고래 찾는 팁</h2>
-  <p class="lead">서쪽 바다에 약 120마리 · 겨울 해안 목격 후기는 못 찾음</p>
+  <p class="lead">서쪽 바다에 약 120마리 · 겨울엔 14시쯤과 해 지기 전 목격 후기가 많아요</p>
   <ul class="rows">
     <li><svg class="i"><use href="#i-boat"/></svg><span>멈춰 있는 투어 배 근처</span></li>
     <li><svg class="i"><use href="#i-people"/></svg><span>다들 가리키는 쪽</span></li>
@@ -337,6 +319,26 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
       <li><a href="https://www.nifs.go.kr/news/actionNewsView.do?MENU_ID=M0000307&amp;NEWS_SEQ=4807">국립수산과학원 개체수</a></li>
       <li><a href="https://www.jeju.go.kr/geopark/community/notice.htm?act=view&amp;seq=1494181">엉알해안 통제 해제 공지</a></li>
       <li><a href="https://bus.jeju.go.kr/">제주 버스정보시스템</a></li>
+    </ul>
+  </details>
+  <details class="src"><summary>맛집·동선 블로그</summary>
+    <ul>
+<li><a href="https://blog.naver.com/glorial0/222936085289">위미 배달 후기 (1)</a></li>
+<li><a href="https://blog.naver.com/imbizzan/222560332419">위미 배달 후기 (2)</a></li>
+<li><a href="https://blog.naver.com/tvfxquknow/224330513344">위미로</a></li>
+<li><a href="https://blog.naver.com/laestrella_/224267465207">주야진</a></li>
+<li><a href="https://blog.naver.com/gina9604/223851166576">BBQ 남원점</a></li>
+<li><a href="https://blog.naver.com/juggum_gae/223329995533">일송회수산</a></li>
+<li><a href="https://blog.naver.com/shushu0429/223644895012">치킨나라 위미점</a></li>
+<li><a href="https://blog.naver.com/ibelieve__v/224124797356">서귀포 해맞이 장소 (2026)</a></li>
+<li><a href="https://blog.naver.com/jeju_dotcom/224519196578">미향해장국 외 모슬포 아침</a></li>
+<li><a href="https://blog.naver.com/mon9okk/223994995771">신도어촌계식당</a></li>
+<li><a href="https://blog.naver.com/junaland_/224485841238">핀스 FINS</a></li>
+<li><a href="https://blog.naver.com/sk57533/224518408977">기운네흑돼지</a></li>
+<li><a href="https://blog.naver.com/wonje_pick/224507840565">흑돼지해물삼합</a></li>
+<li><a href="https://blog.naver.com/bokchi_/224235918586">제주돔베막국수</a></li>
+<li><a href="https://blog.naver.com/him_e_review/223818274577">수월봉 가마솥 순대국</a></li>
+<li><a href="https://blog.naver.com/7838329/224504586373">대춘해장국 공항점</a></li>
     </ul>
   </details>
   <details class="src"><summary>참고한 블로그 52편</summary>
@@ -397,7 +399,7 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
   </details>
 </section>
 
-<footer><p class="bye">못 봐도 겨울 바다 실컷 봤으면 럭키비키</p>2026.12.19 기준 · 밥·구경·숙소는 위치만 추천</footer>
+<footer><p class="bye">못 봐도 겨울 바다 실컷 봤으면 럭키비키</p>2026.12.19 기준 · 영업시간은 블로그 기준이라 전화로 확인</footer>
 </main>
 
 <script>
