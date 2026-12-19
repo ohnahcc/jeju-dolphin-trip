@@ -164,7 +164,7 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
   <p class="sub">배 없이 해안에서만, 찐텐으로 3박 4일</p>
   <a class="maplink" href="./">지도로 보기 →</a>
   <div class="trip">
-    <div><small>숙소</small><span>대정 → 공항쪽</span></div>
+    <div><small>숙소</small><span>남원 → 공항쪽</span></div>
     <div><small>언제</small><span class="num">12/31 – 1/3</span></div>
     <button class="orb num" id="orb" type="button" aria-label="여행 상태">D-?</button>
   </div>
@@ -172,7 +172,6 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
     <div class="fl"><small><svg class="i"><use href="#i-plane"/></svg>가는 편 · 12/31</small><b class="num">18:45</b><span>김포 → 제주 19:55</span></div>
     <div class="fl"><small><svg class="i" style="transform:scaleX(-1)"><use href="#i-plane"/></svg>오는 편 · 1/3</small><b class="num">07:30</b><span>06:30까지 공항</span></div>
   </div>
-  <p class="bus num"><svg class="i"><use href="#i-bus"/></svg>차 못 받으면 151-1번 22:30 공항 출발이 막차</p>
 </header>
 
 <nav aria-label="날짜">
@@ -192,8 +191,9 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
   <h2>출발 전 체크</h2>
   <p class="lead">누르면 체크, 이 폰에만 저장돼요</p>
   <ul class="check">
-    <li><label><input type="checkbox" data-k="car"><span><b>렌터카 예약</b><small>밤 인수 + 1/3 새벽 6시 반납 되는 곳</small></span></label></li>
-    <li><label><input type="checkbox" data-k="stay"><span><b>숙소 예약</b><small>추천 위치: 대정·사계 2박 + 공항 근처나 함덕 1박</small></span></label></li>
+    <li><label><input type="checkbox" data-k="car" checked><span><b>렌터카 예약</b><small>아반떼 25년 · 밤 인수, 1/3 06시 반납 되는지 확인</small></span></label></li>
+    <li><label><input type="checkbox" data-k="stay" checked><span><b>숙소 12/31–1/2</b><small>콴도제주 (남원 위미) · 늦은 체크인 미리 말하기</small></span></label></li>
+    <li><label><input type="checkbox" data-k="stay2"><span><b>숙소 1/2 밤</b><small>추천 위치: 공항 근처나 함덕</small></span></label></li>
     <li><label><input type="checkbox" data-k="gear"><span><b>쌍안경 · 바람막이 · 장갑 · 핫팩</b></span></label></li>
     <li><label><input type="checkbox" data-k="wind"><span><b>전날 밤 바람 예보</b><small>덜 부는 날로 해안 일정 몰기</small></span></label></li>
   </ul>
@@ -208,19 +208,16 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
   <ol class="tl">
     <li class="slot" data-at="2026-12-31T18:45"><time>18:45</time><div><h3>김포 출발</h3></div></li>
     <li class="slot" data-at="2026-12-31T19:55"><time>19:55</time><div><h3>제주 도착 → 렌터카</h3><p class="meta">1층으로 나가기</p></div></li>
-    <li class="slot" data-at="2026-12-31T21:30"><time>21:30</time><div><h3>숙소 (대정·사계 쪽)</h3><p class="meta">차로 1시간</p>
-      <details class="more"><summary>차 못 받으면?</summary>
-        <p>151번 21:45 → 운진항 23:00 / 151-1번 22:30 → 23:40 (막차)</p>
-      </details>
+    <li class="slot" data-at="2026-12-31T21:30"><time>21:30</time><div><h3>콴도제주 (남원 위미)</h3><p class="meta">차로 1시간</p>
     </div></li>
   </ol>
 </section>
 
 <section id="d1">
   <h2>1/1 금 · 해돋이 + 돌고래</h2>
-  <p class="lead">06:35 출발, 오늘이 메인</p>
+  <p class="lead">05:45 출발, 오늘이 메인</p>
   <ol class="tl">
-    <li class="slot sun" data-at="2027-01-01T06:50"><time>06:50</time><div><h3>형제섬 해돋이 07:38</h3><p class="meta">06:35 출발 · 07:20이면 만차일 수 있음</p>
+    <li class="slot sun" data-at="2027-01-01T06:50"><time>06:50</time><div><h3>형제섬 해돋이 07:38</h3><p class="meta">남원에서 05:45 출발 · 07:20이면 만차일 수 있음</p>
       <div class="acts"><a class="btn" href="https://map.naver.com/p/search/형제해안로 192"><svg class="i"><use href="#i-pin"/></svg>지도</a></div>
       <details class="more"><summary>더보기</summary>
         <p>07:10 밝아짐 · 해는 지형 때문에 몇 분 늦게 보일 수 있어요</p>
@@ -243,7 +240,7 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
       </div>
     </div></li>
     <li class="slot sun" data-at="2027-01-01T17:38"><time>17:38</time><div><h3>해넘이</h3><p class="meta">해 지면 찾기 끝</p></div></li>
-    <li class="slot" data-at="2027-01-01T18:30"><time>18:30</time><div><h3>저녁</h3><p class="meta">추천 위치: 모슬포항 근처</p></div></li>
+    <li class="slot" data-at="2027-01-01T18:30"><time>18:30</time><div><h3>저녁</h3><p class="meta">추천 위치: 모슬포항 근처 · 숙소까지 1시간 10분</p></div></li>
     
   </ol>
 </section>
@@ -252,6 +249,7 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
   <h2>1/2 토 · 수월봉, 그다음은?</h2>
   <p class="lead">밤엔 공항 쪽이나 함덕에서 자요</p>
   <ol class="tl">
+    <li class="slot" data-at="2027-01-02T08:10"><time>08:10</time><div><h3>체크아웃 → 출발</h3><p class="meta">수월봉까지 1시간 20분</p></div></li>
     <li class="slot" data-at="2027-01-02T09:30"><time>09:30</time><div><h3>수월봉 엉알해안</h3><p class="meta">고산파출소 주차 · 왕복 1시간</p>
       <div class="acts"><a class="btn" href="https://map.naver.com/p/search/고산파출소"><svg class="i"><use href="#i-pin"/></svg>주차</a><a class="btn" href="https://map.naver.com/p/search/수월봉 엉알해안"><svg class="i"><use href="#i-pin"/></svg>엉알해안</a></div>
       <details class="more"><summary>더보기</summary>
@@ -398,7 +396,7 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
   </details>
 </section>
 
-<footer><p class="bye">못 봐도 겨울 바다 실컷 봤으면 럭키비키</p>2026.12.18 기준 · 밥·구경·숙소는 위치만 추천</footer>
+<footer><p class="bye">못 봐도 겨울 바다 실컷 봤으면 럭키비키</p>2026.12.19 기준 · 밥·구경·숙소는 위치만 추천</footer>
 </main>
 
 <script>
@@ -458,7 +456,7 @@ footer{padding:1.5rem 0 4rem;color:var(--muted);font-size:13px}
   var KEY='jeju-dolphin-check', saved={};
   try{saved=JSON.parse(localStorage.getItem(KEY))||{};}catch(e){}
   document.querySelectorAll('.check input').forEach(function(b){
-    b.checked=!!saved[b.dataset.k];
+    b.checked=(b.dataset.k in saved)?!!saved[b.dataset.k]:b.defaultChecked;
     b.addEventListener('change',function(){saved[b.dataset.k]=b.checked;try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(e){}});
   });
 })();
